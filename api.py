@@ -122,14 +122,18 @@ def get_districts():
 
 
 @app.get("/activities", tags=["Utilities"])
-def get_activities(district: Optional[str] = None, sector: Optional[str] = None):
+def get_activities(district: Optional[str] = None, sector: Optional[str] = None, search: Optional[str] = None):
     """
     Returns all activities in the catalog.
-    Optionally filter by sector letter (e.g. sector=G for retail trade).
+    Optionally filter by sector letter (e.g. sector=G for retail trade),
+    and/or by a free-text search against the activity description (used
+    for both the Path A idea search and the prior-business-experience search).
     """
     df = activity_catalog.copy()
     if sector:
         df = df[df["ISIC_Section"] == sector.upper()]
+    if search:
+        df = df[df["MainActivityDescription"].str.contains(search, case=False, na=False, regex=False)]
     return {
         "count": len(df),
         "activities": df[["ISIC_Detailed", "MainActivityDescription", "ISIC_Section",

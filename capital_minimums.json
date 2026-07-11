@@ -1,0 +1,1897 @@
+{
+  "111": {
+    "min_capital_tzs": 1643000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "112": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "113": {
+    "min_capital_tzs": 360000.0,
+    "basis": "activity_p10",
+    "n": 106
+  },
+  "119": {
+    "min_capital_tzs": 1296000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "122": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "125": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "127": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "128": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "130": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "141": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "145": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "146": {
+    "min_capital_tzs": 141000.0,
+    "basis": "activity_p10",
+    "n": 161
+  },
+  "149": {
+    "min_capital_tzs": 401000.0,
+    "basis": "activity_p10",
+    "n": 104
+  },
+  "150": {
+    "min_capital_tzs": 1372000.0,
+    "basis": "activity_p10",
+    "n": 12
+  },
+  "161": {
+    "min_capital_tzs": 1315000.0,
+    "basis": "activity_p10",
+    "n": 17
+  },
+  "162": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "163": {
+    "min_capital_tzs": 3900000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "164": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "170": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "210": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "220": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "230": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "240": {
+    "min_capital_tzs": 798000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "311": {
+    "min_capital_tzs": 140000.0,
+    "basis": "activity_p10",
+    "n": 167
+  },
+  "312": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "321": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "322": {
+    "min_capital_tzs": 176000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "510": {
+    "min_capital_tzs": 18541000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "610": {
+    "min_capital_tzs": 10157000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "620": {
+    "min_capital_tzs": 3352000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "729": {
+    "min_capital_tzs": 4294000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "810": {
+    "min_capital_tzs": 14077000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "891": {
+    "min_capital_tzs": 3352000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "893": {
+    "min_capital_tzs": 3352000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "899": {
+    "min_capital_tzs": 3282000.0,
+    "basis": "activity_p10",
+    "n": 21
+  },
+  "910": {
+    "min_capital_tzs": 34302000.0,
+    "basis": "activity_p10",
+    "n": 17
+  },
+  "990": {
+    "min_capital_tzs": 4133000.0,
+    "basis": "activity_p10",
+    "n": 22
+  },
+  "1010": {
+    "min_capital_tzs": 399000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "1020": {
+    "min_capital_tzs": 158000.0,
+    "basis": "activity_p10",
+    "n": 168
+  },
+  "1030": {
+    "min_capital_tzs": 3293000.0,
+    "basis": "activity_p10",
+    "n": 169
+  },
+  "1040": {
+    "min_capital_tzs": 155000.0,
+    "basis": "activity_p10",
+    "n": 173
+  },
+  "1050": {
+    "min_capital_tzs": 1756000.0,
+    "basis": "activity_p10",
+    "n": 176
+  },
+  "1061": {
+    "min_capital_tzs": 268000.0,
+    "basis": "activity_p10",
+    "n": 331
+  },
+  "1062": {
+    "min_capital_tzs": 251000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "1071": {
+    "min_capital_tzs": 200000.0,
+    "basis": "activity_p10",
+    "n": 318
+  },
+  "1072": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "1073": {
+    "min_capital_tzs": 1009000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "1074": {
+    "min_capital_tzs": 233000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "1075": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "1079": {
+    "min_capital_tzs": 776000.0,
+    "basis": "activity_p10",
+    "n": 309
+  },
+  "1080": {
+    "min_capital_tzs": 251000.0,
+    "basis": "activity_p10",
+    "n": 22
+  },
+  "1101": {
+    "min_capital_tzs": 152000.0,
+    "basis": "activity_p10",
+    "n": 167
+  },
+  "1102": {
+    "min_capital_tzs": 271000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "1103": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "1104": {
+    "min_capital_tzs": 194000.0,
+    "basis": "activity_p10",
+    "n": 510
+  },
+  "1200": {
+    "min_capital_tzs": 194000.0,
+    "basis": "activity_p10",
+    "n": 163
+  },
+  "1311": {
+    "min_capital_tzs": 1002000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "1312": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "1313": {
+    "min_capital_tzs": 296000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "1391": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "1392": {
+    "min_capital_tzs": 155000.0,
+    "basis": "activity_p10",
+    "n": 341
+  },
+  "1393": {
+    "min_capital_tzs": 178000.0,
+    "basis": "activity_p10",
+    "n": 159
+  },
+  "1394": {
+    "min_capital_tzs": 1508000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "1399": {
+    "min_capital_tzs": 452000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "1410": {
+    "min_capital_tzs": 200000.0,
+    "basis": "activity_p10",
+    "n": 798
+  },
+  "1420": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "1430": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "1512": {
+    "min_capital_tzs": 147000.0,
+    "basis": "activity_p10",
+    "n": 28
+  },
+  "1520": {
+    "min_capital_tzs": 177000.0,
+    "basis": "activity_p10",
+    "n": 127
+  },
+  "1610": {
+    "min_capital_tzs": 317000.0,
+    "basis": "activity_p10",
+    "n": 83
+  },
+  "1621": {
+    "min_capital_tzs": 268000.0,
+    "basis": "activity_p10",
+    "n": 16
+  },
+  "1622": {
+    "min_capital_tzs": 172000.0,
+    "basis": "activity_p10",
+    "n": 349
+  },
+  "1623": {
+    "min_capital_tzs": 192000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "1629": {
+    "min_capital_tzs": 203000.0,
+    "basis": "activity_p10",
+    "n": 296
+  },
+  "1701": {
+    "min_capital_tzs": 1143000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "1702": {
+    "min_capital_tzs": 782000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "1709": {
+    "min_capital_tzs": 339000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "1811": {
+    "min_capital_tzs": 176000.0,
+    "basis": "activity_p10",
+    "n": 155
+  },
+  "1812": {
+    "min_capital_tzs": 974000.0,
+    "basis": "activity_p10",
+    "n": 39
+  },
+  "1814": {
+    "min_capital_tzs": 273000.0,
+    "basis": "activity_p10",
+    "n": 103
+  },
+  "1820": {
+    "min_capital_tzs": 1731000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "1910": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "1920": {
+    "min_capital_tzs": 789000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2011": {
+    "min_capital_tzs": 402000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "2012": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "2013": {
+    "min_capital_tzs": 183000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "2021": {
+    "min_capital_tzs": 1318000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "2022": {
+    "min_capital_tzs": 1285000.0,
+    "basis": "activity_p10",
+    "n": 15
+  },
+  "2023": {
+    "min_capital_tzs": 921000.0,
+    "basis": "activity_p10",
+    "n": 313
+  },
+  "2029": {
+    "min_capital_tzs": 212000.0,
+    "basis": "activity_p10",
+    "n": 14
+  },
+  "2030": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2100": {
+    "min_capital_tzs": 1470000.0,
+    "basis": "activity_p10",
+    "n": 18
+  },
+  "2211": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "2219": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2220": {
+    "min_capital_tzs": 559000.0,
+    "basis": "activity_p10",
+    "n": 305
+  },
+  "2310": {
+    "min_capital_tzs": 139000.0,
+    "basis": "activity_p10",
+    "n": 22
+  },
+  "2392": {
+    "min_capital_tzs": 274000.0,
+    "basis": "activity_p10",
+    "n": 12
+  },
+  "2393": {
+    "min_capital_tzs": 1241000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "2394": {
+    "min_capital_tzs": 154000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "2395": {
+    "min_capital_tzs": 251000.0,
+    "basis": "activity_p10",
+    "n": 275
+  },
+  "2396": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "2399": {
+    "min_capital_tzs": 278000.0,
+    "basis": "activity_p10",
+    "n": 18
+  },
+  "2410": {
+    "min_capital_tzs": 320000.0,
+    "basis": "activity_p10",
+    "n": 40
+  },
+  "2420": {
+    "min_capital_tzs": 455000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2431": {
+    "min_capital_tzs": 125000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "2432": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2511": {
+    "min_capital_tzs": 170000.0,
+    "basis": "activity_p10",
+    "n": 973
+  },
+  "2512": {
+    "min_capital_tzs": 192000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2591": {
+    "min_capital_tzs": 150000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2592": {
+    "min_capital_tzs": 223000.0,
+    "basis": "activity_p10",
+    "n": 17
+  },
+  "2593": {
+    "min_capital_tzs": 423000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "2599": {
+    "min_capital_tzs": 144000.0,
+    "basis": "activity_p10",
+    "n": 168
+  },
+  "2610": {
+    "min_capital_tzs": 6338000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2620": {
+    "min_capital_tzs": 1260000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "2630": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "2640": {
+    "min_capital_tzs": 198000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "2651": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "2660": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "2670": {
+    "min_capital_tzs": 245000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "2710": {
+    "min_capital_tzs": 584000.0,
+    "basis": "activity_p10",
+    "n": 19
+  },
+  "2720": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2731": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "2732": {
+    "min_capital_tzs": 1309000.0,
+    "basis": "activity_p10",
+    "n": 17
+  },
+  "2733": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2740": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2750": {
+    "min_capital_tzs": 170000.0,
+    "basis": "activity_p10",
+    "n": 51
+  },
+  "2790": {
+    "min_capital_tzs": 2356000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "2811": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "2813": {
+    "min_capital_tzs": 1418000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "2815": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2816": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "2817": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "2819": {
+    "min_capital_tzs": 330000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "2821": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "2822": {
+    "min_capital_tzs": 248000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "2823": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "2824": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "2825": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "2829": {
+    "min_capital_tzs": 141000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "2830": {
+    "min_capital_tzs": 195000.0,
+    "basis": "activity_p10",
+    "n": 103
+  },
+  "2910": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "2920": {
+    "min_capital_tzs": 853000.0,
+    "basis": "activity_p10",
+    "n": 12
+  },
+  "2930": {
+    "min_capital_tzs": 402000.0,
+    "basis": "activity_p10",
+    "n": 24
+  },
+  "3011": {
+    "min_capital_tzs": 207000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "3091": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "3092": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "3099": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "3100": {
+    "min_capital_tzs": 209000.0,
+    "basis": "activity_p10",
+    "n": 674
+  },
+  "3211": {
+    "min_capital_tzs": 181000.0,
+    "basis": "activity_p10",
+    "n": 90
+  },
+  "3212": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "3230": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "3240": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "3250": {
+    "min_capital_tzs": 556000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "3290": {
+    "min_capital_tzs": 341000.0,
+    "basis": "activity_p10",
+    "n": 49
+  },
+  "3311": {
+    "min_capital_tzs": 2261000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "3312": {
+    "min_capital_tzs": 1803000.0,
+    "basis": "activity_p10",
+    "n": 170
+  },
+  "3313": {
+    "min_capital_tzs": 169000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "3314": {
+    "min_capital_tzs": 406000.0,
+    "basis": "activity_p10",
+    "n": 14
+  },
+  "3319": {
+    "min_capital_tzs": 968000.0,
+    "basis": "activity_p10",
+    "n": 12
+  },
+  "3320": {
+    "min_capital_tzs": 199000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "3510": {
+    "min_capital_tzs": 612000.0,
+    "basis": "activity_p10",
+    "n": 24
+  },
+  "3520": {
+    "min_capital_tzs": 5817000.0,
+    "basis": "activity_p10",
+    "n": 16
+  },
+  "3530": {
+    "min_capital_tzs": 421000.0,
+    "basis": "activity_p10",
+    "n": 112
+  },
+  "3600": {
+    "min_capital_tzs": 231000.0,
+    "basis": "activity_p10",
+    "n": 545
+  },
+  "3700": {
+    "min_capital_tzs": 212000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "3811": {
+    "min_capital_tzs": 196000.0,
+    "basis": "activity_p10",
+    "n": 170
+  },
+  "3812": {
+    "min_capital_tzs": 212000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "3821": {
+    "min_capital_tzs": 865000.0,
+    "basis": "activity_p10",
+    "n": 107
+  },
+  "3822": {
+    "min_capital_tzs": 212000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "3830": {
+    "min_capital_tzs": 287000.0,
+    "basis": "activity_p10",
+    "n": 110
+  },
+  "3832": {
+    "min_capital_tzs": 156000.0,
+    "basis": "activity_p10",
+    "n": 158
+  },
+  "3900": {
+    "min_capital_tzs": 212000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "4100": {
+    "min_capital_tzs": 179000.0,
+    "basis": "activity_p10",
+    "n": 767
+  },
+  "4210": {
+    "min_capital_tzs": 3559000.0,
+    "basis": "activity_p10",
+    "n": 185
+  },
+  "4220": {
+    "min_capital_tzs": 6248000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "4221": {
+    "min_capital_tzs": 158000.0,
+    "basis": "activity_p10",
+    "n": 158
+  },
+  "4290": {
+    "min_capital_tzs": 2139000.0,
+    "basis": "activity_p10",
+    "n": 35
+  },
+  "4312": {
+    "min_capital_tzs": 191000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "4321": {
+    "min_capital_tzs": 2907000.0,
+    "basis": "activity_p10",
+    "n": 190
+  },
+  "4322": {
+    "min_capital_tzs": 149000.0,
+    "basis": "activity_p10",
+    "n": 321
+  },
+  "4329": {
+    "min_capital_tzs": 7036000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "4330": {
+    "min_capital_tzs": 191000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "4334": {
+    "min_capital_tzs": 166000.0,
+    "basis": "activity_p10",
+    "n": 158
+  },
+  "4390": {
+    "min_capital_tzs": 1509000.0,
+    "basis": "activity_p10",
+    "n": 43
+  },
+  "4510": {
+    "min_capital_tzs": 387000.0,
+    "basis": "activity_p10",
+    "n": 132
+  },
+  "4520": {
+    "min_capital_tzs": 194000.0,
+    "basis": "activity_p10",
+    "n": 786
+  },
+  "4530": {
+    "min_capital_tzs": 294000.0,
+    "basis": "activity_p10",
+    "n": 1466
+  },
+  "4540": {
+    "min_capital_tzs": 227000.0,
+    "basis": "activity_p10",
+    "n": 710
+  },
+  "4610": {
+    "min_capital_tzs": 145000.0,
+    "basis": "activity_p10",
+    "n": 183
+  },
+  "4620": {
+    "min_capital_tzs": 297000.0,
+    "basis": "activity_p10",
+    "n": 218
+  },
+  "4630": {
+    "min_capital_tzs": 182000.0,
+    "basis": "activity_p10",
+    "n": 1767
+  },
+  "4641": {
+    "min_capital_tzs": 392000.0,
+    "basis": "activity_p10",
+    "n": 317
+  },
+  "4649": {
+    "min_capital_tzs": 1171000.0,
+    "basis": "activity_p10",
+    "n": 282
+  },
+  "4651": {
+    "min_capital_tzs": 170000.0,
+    "basis": "activity_p10",
+    "n": 57
+  },
+  "4652": {
+    "min_capital_tzs": 317000.0,
+    "basis": "activity_p10",
+    "n": 222
+  },
+  "4653": {
+    "min_capital_tzs": 542000.0,
+    "basis": "activity_p10",
+    "n": 37
+  },
+  "4659": {
+    "min_capital_tzs": 1013000.0,
+    "basis": "activity_p10",
+    "n": 293
+  },
+  "4661": {
+    "min_capital_tzs": 186000.0,
+    "basis": "activity_p10",
+    "n": 752
+  },
+  "4662": {
+    "min_capital_tzs": 375000.0,
+    "basis": "activity_p10",
+    "n": 15
+  },
+  "4663": {
+    "min_capital_tzs": 553000.0,
+    "basis": "activity_p10",
+    "n": 453
+  },
+  "4669": {
+    "min_capital_tzs": 1416000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "4690": {
+    "min_capital_tzs": 232000.0,
+    "basis": "activity_p10",
+    "n": 36
+  },
+  "4711": {
+    "min_capital_tzs": 310000.0,
+    "basis": "activity_p10",
+    "n": 757
+  },
+  "4719": {
+    "min_capital_tzs": 219000.0,
+    "basis": "activity_p10",
+    "n": 297
+  },
+  "4721": {
+    "min_capital_tzs": 187000.0,
+    "basis": "activity_p10",
+    "n": 1862
+  },
+  "4722": {
+    "min_capital_tzs": 210000.0,
+    "basis": "activity_p10",
+    "n": 701
+  },
+  "4723": {
+    "min_capital_tzs": 220000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "4729": {
+    "min_capital_tzs": 154000.0,
+    "basis": "activity_p10",
+    "n": 631
+  },
+  "4730": {
+    "min_capital_tzs": 251000.0,
+    "basis": "activity_p10",
+    "n": 447
+  },
+  "4741": {
+    "min_capital_tzs": 337000.0,
+    "basis": "activity_p10",
+    "n": 514
+  },
+  "4742": {
+    "min_capital_tzs": 263000.0,
+    "basis": "activity_p10",
+    "n": 72
+  },
+  "4751": {
+    "min_capital_tzs": 169000.0,
+    "basis": "activity_p10",
+    "n": 627
+  },
+  "4752": {
+    "min_capital_tzs": 286000.0,
+    "basis": "activity_p10",
+    "n": 1778
+  },
+  "4753": {
+    "min_capital_tzs": 306000.0,
+    "basis": "activity_p10",
+    "n": 144
+  },
+  "4754": {
+    "min_capital_tzs": 1024000.0,
+    "basis": "activity_p10",
+    "n": 268
+  },
+  "4759": {
+    "min_capital_tzs": 202000.0,
+    "basis": "activity_p10",
+    "n": 1971
+  },
+  "4761": {
+    "min_capital_tzs": 194000.0,
+    "basis": "activity_p10",
+    "n": 908
+  },
+  "4762": {
+    "min_capital_tzs": 236000.0,
+    "basis": "activity_p10",
+    "n": 30
+  },
+  "4763": {
+    "min_capital_tzs": 190000.0,
+    "basis": "activity_p10",
+    "n": 44
+  },
+  "4764": {
+    "min_capital_tzs": 626000.0,
+    "basis": "activity_p10",
+    "n": 62
+  },
+  "4771": {
+    "min_capital_tzs": 224000.0,
+    "basis": "activity_p10",
+    "n": 2137
+  },
+  "4772": {
+    "min_capital_tzs": 241000.0,
+    "basis": "activity_p10",
+    "n": 2172
+  },
+  "4773": {
+    "min_capital_tzs": 338000.0,
+    "basis": "activity_p10",
+    "n": 829
+  },
+  "4774": {
+    "min_capital_tzs": 281000.0,
+    "basis": "activity_p10",
+    "n": 134
+  },
+  "4781": {
+    "min_capital_tzs": 986000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "4782": {
+    "min_capital_tzs": 276000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "4789": {
+    "min_capital_tzs": 220000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "4791": {
+    "min_capital_tzs": 159000.0,
+    "basis": "activity_p10",
+    "n": 165
+  },
+  "4799": {
+    "min_capital_tzs": 1122000.0,
+    "basis": "activity_p10",
+    "n": 21
+  },
+  "4911": {
+    "min_capital_tzs": 233000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "4912": {
+    "min_capital_tzs": 4669000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "4921": {
+    "min_capital_tzs": 6417000.0,
+    "basis": "activity_p10",
+    "n": 26
+  },
+  "4922": {
+    "min_capital_tzs": 176000.0,
+    "basis": "activity_p10",
+    "n": 1429
+  },
+  "4923": {
+    "min_capital_tzs": 641000.0,
+    "basis": "activity_p10",
+    "n": 761
+  },
+  "5011": {
+    "min_capital_tzs": 50989000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "5012": {
+    "min_capital_tzs": 8963000.0,
+    "basis": "activity_p10",
+    "n": 84
+  },
+  "5022": {
+    "min_capital_tzs": 39570000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "5110": {
+    "min_capital_tzs": 6041000.0,
+    "basis": "activity_p10",
+    "n": 25
+  },
+  "5120": {
+    "min_capital_tzs": 20927000.0,
+    "basis": "activity_p10",
+    "n": 12
+  },
+  "5210": {
+    "min_capital_tzs": 2633000.0,
+    "basis": "activity_p10",
+    "n": 47
+  },
+  "5221": {
+    "min_capital_tzs": 146000.0,
+    "basis": "activity_p10",
+    "n": 334
+  },
+  "5222": {
+    "min_capital_tzs": 1406000.0,
+    "basis": "activity_p10",
+    "n": 18
+  },
+  "5223": {
+    "min_capital_tzs": 22283000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "5224": {
+    "min_capital_tzs": 222000.0,
+    "basis": "activity_p10",
+    "n": 277
+  },
+  "5229": {
+    "min_capital_tzs": 2292000.0,
+    "basis": "activity_p10",
+    "n": 338
+  },
+  "5310": {
+    "min_capital_tzs": 14082000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "5320": {
+    "min_capital_tzs": 851000.0,
+    "basis": "activity_p10",
+    "n": 141
+  },
+  "5510": {
+    "min_capital_tzs": 545000.0,
+    "basis": "activity_p10",
+    "n": 1703
+  },
+  "5520": {
+    "min_capital_tzs": 42766000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "5590": {
+    "min_capital_tzs": 936000.0,
+    "basis": "activity_p10",
+    "n": 40
+  },
+  "5610": {
+    "min_capital_tzs": 160000.0,
+    "basis": "activity_p10",
+    "n": 3529
+  },
+  "5621": {
+    "min_capital_tzs": 1554000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "5629": {
+    "min_capital_tzs": 1233000.0,
+    "basis": "activity_p10",
+    "n": 33
+  },
+  "5630": {
+    "min_capital_tzs": 513000.0,
+    "basis": "activity_p10",
+    "n": 580
+  },
+  "5811": {
+    "min_capital_tzs": 843000.0,
+    "basis": "activity_p10",
+    "n": 107
+  },
+  "5813": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "5819": {
+    "min_capital_tzs": 14804000.0,
+    "basis": "activity_p10",
+    "n": 18
+  },
+  "5820": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "5821": {
+    "min_capital_tzs": 327000.0,
+    "basis": "activity_p10",
+    "n": 103
+  },
+  "5911": {
+    "min_capital_tzs": 260000.0,
+    "basis": "activity_p10",
+    "n": 104
+  },
+  "5912": {
+    "min_capital_tzs": 287000.0,
+    "basis": "activity_p10",
+    "n": 105
+  },
+  "5913": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "5920": {
+    "min_capital_tzs": 405000.0,
+    "basis": "activity_p10",
+    "n": 311
+  },
+  "6010": {
+    "min_capital_tzs": 5228000.0,
+    "basis": "activity_p10",
+    "n": 172
+  },
+  "6020": {
+    "min_capital_tzs": 1960000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "6110": {
+    "min_capital_tzs": 261000.0,
+    "basis": "activity_p10",
+    "n": 328
+  },
+  "6120": {
+    "min_capital_tzs": 1601000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "6130": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "6190": {
+    "min_capital_tzs": 5896000.0,
+    "basis": "activity_p10",
+    "n": 35
+  },
+  "6201": {
+    "min_capital_tzs": 760000.0,
+    "basis": "activity_p10",
+    "n": 392
+  },
+  "6202": {
+    "min_capital_tzs": 388000.0,
+    "basis": "activity_p10",
+    "n": 222
+  },
+  "6209": {
+    "min_capital_tzs": 1002000.0,
+    "basis": "activity_p10",
+    "n": 305
+  },
+  "6311": {
+    "min_capital_tzs": 287000.0,
+    "basis": "activity_p10",
+    "n": 210
+  },
+  "6312": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6391": {
+    "min_capital_tzs": 414000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6399": {
+    "min_capital_tzs": 5306000.0,
+    "basis": "activity_p10",
+    "n": 18
+  },
+  "6411": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "6419": {
+    "min_capital_tzs": 1979000.0,
+    "basis": "activity_p10",
+    "n": 130
+  },
+  "6420": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "6430": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6491": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6492": {
+    "min_capital_tzs": 1330000.0,
+    "basis": "activity_p10",
+    "n": 600
+  },
+  "6499": {
+    "min_capital_tzs": 1375000.0,
+    "basis": "activity_p10",
+    "n": 230
+  },
+  "6511": {
+    "min_capital_tzs": 1352000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "6512": {
+    "min_capital_tzs": 1423000.0,
+    "basis": "activity_p10",
+    "n": 194
+  },
+  "6530": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6611": {
+    "min_capital_tzs": 7060000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "6612": {
+    "min_capital_tzs": 3100000.0,
+    "basis": "activity_p10",
+    "n": 178
+  },
+  "6619": {
+    "min_capital_tzs": 557000.0,
+    "basis": "activity_p10",
+    "n": 298
+  },
+  "6621": {
+    "min_capital_tzs": 1175000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "6622": {
+    "min_capital_tzs": 934000.0,
+    "basis": "activity_p10",
+    "n": 337
+  },
+  "6629": {
+    "min_capital_tzs": 775000.0,
+    "basis": "activity_p10",
+    "n": 14
+  },
+  "6630": {
+    "min_capital_tzs": 9372000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "6810": {
+    "min_capital_tzs": 3692000.0,
+    "basis": "activity_p10",
+    "n": 469
+  },
+  "6820": {
+    "min_capital_tzs": 14515000.0,
+    "basis": "activity_p10",
+    "n": 62
+  },
+  "6910": {
+    "min_capital_tzs": 1192000.0,
+    "basis": "activity_p10",
+    "n": 332
+  },
+  "6920": {
+    "min_capital_tzs": 1667000.0,
+    "basis": "activity_p10",
+    "n": 433
+  },
+  "7020": {
+    "min_capital_tzs": 741000.0,
+    "basis": "activity_p10",
+    "n": 92
+  },
+  "7110": {
+    "min_capital_tzs": 1567000.0,
+    "basis": "activity_p10",
+    "n": 450
+  },
+  "7120": {
+    "min_capital_tzs": 4384000.0,
+    "basis": "activity_p10",
+    "n": 174
+  },
+  "7210": {
+    "min_capital_tzs": 236000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "7220": {
+    "min_capital_tzs": 742000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "7310": {
+    "min_capital_tzs": 2856000.0,
+    "basis": "activity_p10",
+    "n": 181
+  },
+  "7320": {
+    "min_capital_tzs": 1860000.0,
+    "basis": "activity_p10",
+    "n": 170
+  },
+  "7410": {
+    "min_capital_tzs": 1066000.0,
+    "basis": "activity_p10",
+    "n": 10
+  },
+  "7420": {
+    "min_capital_tzs": 546000.0,
+    "basis": "activity_p10",
+    "n": 252
+  },
+  "7430": {
+    "min_capital_tzs": 222000.0,
+    "basis": "activity_p10",
+    "n": 103
+  },
+  "7490": {
+    "min_capital_tzs": 787000.0,
+    "basis": "activity_p10",
+    "n": 92
+  },
+  "7500": {
+    "min_capital_tzs": 10126000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "7710": {
+    "min_capital_tzs": 2529000.0,
+    "basis": "activity_p10",
+    "n": 180
+  },
+  "7721": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "7729": {
+    "min_capital_tzs": 357000.0,
+    "basis": "activity_p10",
+    "n": 120
+  },
+  "7730": {
+    "min_capital_tzs": 637000.0,
+    "basis": "activity_p10",
+    "n": 118
+  },
+  "7740": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "7810": {
+    "min_capital_tzs": 1244000.0,
+    "basis": "activity_p10",
+    "n": 283
+  },
+  "7820": {
+    "min_capital_tzs": 342000.0,
+    "basis": "activity_p10",
+    "n": 104
+  },
+  "7830": {
+    "min_capital_tzs": 1501000.0,
+    "basis": "activity_p10",
+    "n": 13
+  },
+  "7911": {
+    "min_capital_tzs": 2519000.0,
+    "basis": "activity_p10",
+    "n": 234
+  },
+  "7912": {
+    "min_capital_tzs": 482000.0,
+    "basis": "activity_p10",
+    "n": 21
+  },
+  "7990": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "8010": {
+    "min_capital_tzs": 278000.0,
+    "basis": "activity_p10",
+    "n": 410
+  },
+  "8020": {
+    "min_capital_tzs": 249000.0,
+    "basis": "activity_p10",
+    "n": 21
+  },
+  "8030": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "8110": {
+    "min_capital_tzs": 442000.0,
+    "basis": "activity_p10",
+    "n": 23
+  },
+  "8121": {
+    "min_capital_tzs": 2042000.0,
+    "basis": "activity_p10",
+    "n": 201
+  },
+  "8129": {
+    "min_capital_tzs": 277000.0,
+    "basis": "activity_p10",
+    "n": 114
+  },
+  "8130": {
+    "min_capital_tzs": 1622000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "8211": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "8219": {
+    "min_capital_tzs": 747000.0,
+    "basis": "activity_p10",
+    "n": 39
+  },
+  "8220": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "8230": {
+    "min_capital_tzs": 276000.0,
+    "basis": "activity_p10",
+    "n": 104
+  },
+  "8291": {
+    "min_capital_tzs": 637000.0,
+    "basis": "activity_p10",
+    "n": 9
+  },
+  "8292": {
+    "min_capital_tzs": 588000.0,
+    "basis": "sector_p10_fallback",
+    "n": 1
+  },
+  "8299": {
+    "min_capital_tzs": 1020000.0,
+    "basis": "activity_p10",
+    "n": 382
+  },
+  "8510": {
+    "min_capital_tzs": 2651000.0,
+    "basis": "activity_p10",
+    "n": 1607
+  },
+  "8521": {
+    "min_capital_tzs": 1804000.0,
+    "basis": "activity_p10",
+    "n": 330
+  },
+  "8522": {
+    "min_capital_tzs": 1727000.0,
+    "basis": "activity_p10",
+    "n": 41
+  },
+  "8530": {
+    "min_capital_tzs": 2715000.0,
+    "basis": "activity_p10",
+    "n": 211
+  },
+  "8532": {
+    "min_capital_tzs": 1805000.0,
+    "basis": "activity_p10",
+    "n": 330
+  },
+  "8541": {
+    "min_capital_tzs": 88320000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "8549": {
+    "min_capital_tzs": 2396000.0,
+    "basis": "activity_p10",
+    "n": 146
+  },
+  "8550": {
+    "min_capital_tzs": 1025000.0,
+    "basis": "activity_p10",
+    "n": 295
+  },
+  "8553": {
+    "min_capital_tzs": 885000.0,
+    "basis": "activity_p10",
+    "n": 268
+  },
+  "8559": {
+    "min_capital_tzs": 287000.0,
+    "basis": "activity_p10",
+    "n": 103
+  },
+  "8610": {
+    "min_capital_tzs": 1952000.0,
+    "basis": "activity_p10",
+    "n": 526
+  },
+  "8620": {
+    "min_capital_tzs": 1048000.0,
+    "basis": "activity_p10",
+    "n": 590
+  },
+  "8690": {
+    "min_capital_tzs": 363000.0,
+    "basis": "activity_p10",
+    "n": 657
+  },
+  "8710": {
+    "min_capital_tzs": 812000.0,
+    "basis": "sector_p10_fallback",
+    "n": 4
+  },
+  "8720": {
+    "min_capital_tzs": 1102000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "8730": {
+    "min_capital_tzs": 812000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "8790": {
+    "min_capital_tzs": 1402000.0,
+    "basis": "activity_p10",
+    "n": 17
+  },
+  "8810": {
+    "min_capital_tzs": 812000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "8890": {
+    "min_capital_tzs": 863000.0,
+    "basis": "activity_p10",
+    "n": 21
+  },
+  "9000": {
+    "min_capital_tzs": 1981000.0,
+    "basis": "activity_p10",
+    "n": 26
+  },
+  "9101": {
+    "min_capital_tzs": 3199000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "9103": {
+    "min_capital_tzs": 7683000.0,
+    "basis": "activity_p10",
+    "n": 7
+  },
+  "9200": {
+    "min_capital_tzs": 1476000.0,
+    "basis": "activity_p10",
+    "n": 89
+  },
+  "9311": {
+    "min_capital_tzs": 1300000.0,
+    "basis": "activity_p10",
+    "n": 23
+  },
+  "9312": {
+    "min_capital_tzs": 1013000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "9319": {
+    "min_capital_tzs": 494000.0,
+    "basis": "activity_p10",
+    "n": 22
+  },
+  "9321": {
+    "min_capital_tzs": 1236000.0,
+    "basis": "activity_p10",
+    "n": 8
+  },
+  "9329": {
+    "min_capital_tzs": 539000.0,
+    "basis": "activity_p10",
+    "n": 46
+  },
+  "9411": {
+    "min_capital_tzs": 165000.0,
+    "basis": "sector_p10_fallback",
+    "n": 2
+  },
+  "9412": {
+    "min_capital_tzs": 181000.0,
+    "basis": "activity_p10",
+    "n": 11
+  },
+  "9420": {
+    "min_capital_tzs": 332000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "9491": {
+    "min_capital_tzs": 177000.0,
+    "basis": "activity_p10",
+    "n": 778
+  },
+  "9492": {
+    "min_capital_tzs": 168000.0,
+    "basis": "activity_p10",
+    "n": 30
+  },
+  "9499": {
+    "min_capital_tzs": 205000.0,
+    "basis": "activity_p10",
+    "n": 81
+  },
+  "9511": {
+    "min_capital_tzs": 153000.0,
+    "basis": "activity_p10",
+    "n": 169
+  },
+  "9512": {
+    "min_capital_tzs": 180000.0,
+    "basis": "activity_p10",
+    "n": 165
+  },
+  "9521": {
+    "min_capital_tzs": 258000.0,
+    "basis": "activity_p10",
+    "n": 16
+  },
+  "9522": {
+    "min_capital_tzs": 1191000.0,
+    "basis": "activity_p10",
+    "n": 5
+  },
+  "9524": {
+    "min_capital_tzs": 165000.0,
+    "basis": "sector_p10_fallback",
+    "n": 3
+  },
+  "9525": {
+    "min_capital_tzs": 190000.0,
+    "basis": "activity_p10",
+    "n": 157
+  },
+  "9529": {
+    "min_capital_tzs": 158000.0,
+    "basis": "activity_p10",
+    "n": 636
+  },
+  "9601": {
+    "min_capital_tzs": 158000.0,
+    "basis": "activity_p10",
+    "n": 581
+  },
+  "9602": {
+    "min_capital_tzs": 163000.0,
+    "basis": "activity_p10",
+    "n": 975
+  },
+  "9603": {
+    "min_capital_tzs": 430000.0,
+    "basis": "activity_p10",
+    "n": 6
+  },
+  "9609": {
+    "min_capital_tzs": 153000.0,
+    "basis": "activity_p10",
+    "n": 81
+  }
+}

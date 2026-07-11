@@ -38,6 +38,7 @@ import joblib
 
 from features import SECTOR_NAMES, get_age_gender_rule
 from ward_geography import COASTAL_WARDS, INLAND_WATER_WARDS
+from capital_limits import check_capital_minimum, get_minimum_capital
 
 # ISIC codes that require real water access (marine/lake fishing &
 # aquaculture). Used to stop predict_path_b from ever recommending
@@ -193,6 +194,32 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
     isic_section = activity['ISIC_Section']
 
     capital_was_provided = capital_tzs is not None
+
+    # ── HARD STOP: capital below realistic minimum for this activity ──
+    # Don't waste a model call on a prediction that would be misleading.
+    # Tell the person the real minimum immediately and stop here.
+    if capital_was_provided:
+        min_info = get_minimum_capital(isic_detailed)
+        if min_info and capital_tzs < min_info['min_capital_tzs']:
+            return {
+                'activity': activity['MainActivityDescription'],
+                'sector': SECTOR_NAMES.get(isic_section, isic_section),
+                'location': {'district': district, 'ward': ward, 'village': village},
+                'blocked': True,
+                'reason': 'capital_below_minimum',
+                'min_capital_tzs': min_info['min_capital_tzs'],
+                'your_capital_tzs': capital_tzs,
+                'message': (
+                    f"TZS {capital_tzs:,.0f} is below the realistic minimum for "
+                    f"{activity['MainActivityDescription']}. Businesses of this type in our "
+                    f"data need at least TZS {min_info['min_capital_tzs']:,.0f} to start. "
+                    f"We haven't run a prediction because the result would be misleading at "
+                    f"this capital level — either raise more capital, or try a business type "
+                    f"suited to your current budget."
+                ),
+                'model_version': 'LONeT v2.5',
+            }
+
     if capital_tzs is None:
         capital_tzs = activity['Typical_Capital_TZS']
 
@@ -218,6 +245,10 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
             "estimate below assumes you'd be traveling to a coastal area to fish — it does "
             "not reflect doing this activity locally."
         )
+    if capital_was_provided:
+        cap_warning = check_capital_minimum(isic_detailed, capital_tzs, activity['MainActivityDescription'])
+        if cap_warning:
+            warnings.append(cap_warning)
 
     return {
         'activity': activity['MainActivityDescription'],
@@ -227,6 +258,7 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
         'success_chance': success_category,
         'existing_similar_businesses_in_area': int(sat_count),
         'warnings': warnings,
+        'model_version': 'LONeT v2.5',
         **report,
     }
 
@@ -235,7 +267,8 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
 # PATH B: user has NO idea -> recommend activities
 # ------------------------------------------------------------------
 def predict_path_b(district, ward=None, village=None, capital_tzs=None,
-                    age=None, gender=None, workers=1, top_n=5):
+                    age=None, gender=None, workers=1, top_n=5,
+                    prior_experience_isic=None):
     """
     Returns top_n recommended activities for this person, sorted
     High -> Medium -> Low, with High given the most slots, Medium
@@ -304,6 +337,8 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
         annual_profit = monthly_profit * 12
         roi = (annual_profit / cap) if cap > 0 else 0
 
+        cand_warning = check_capital_minimum(act['ISIC_Detailed'], capital_tzs, act['MainActivityDescription']) if capital_tzs is not None else None
+
         candidates.append({
             'isic_detailed': act['ISIC_Detailed'],
             'activity': act['MainActivityDescription'],
@@ -314,9 +349,27 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
             'roi': roi,
             'existing_similar_businesses_in_area': int(sat_count),
             'score': score,
+            'warning': cand_warning,
+            'model_version': 'LONeT v2.5',
         })
 
     cand_df = pd.DataFrame(candidates)
+
+    # ── Prior-experience boost ──────────────────────────────────────
+    # If this person has run businesses before, activities in the SAME
+    # sector as their prior experience get a scoring boost (+25%) and
+    # are flagged 'matches_your_experience' so the frontend can show
+    # them as "Based on your experience" separately from the general
+    # ranking. This does not change WHICH activities are eligible —
+    # only how they're ranked/labeled.
+    if prior_experience_isic and len(cand_df) > 0:
+        exp_rows = activity_catalog[activity_catalog['ISIC_Detailed'].isin(prior_experience_isic)]
+        experience_sections = set(exp_rows['ISIC_Section'].unique())
+        cand_df['matches_your_experience'] = cand_df['isic_section'].isin(experience_sections)
+        cand_df.loc[cand_df['matches_your_experience'], 'score'] *= 1.25
+    elif len(cand_df) > 0:
+        cand_df['matches_your_experience'] = False
+
 
     if len(cand_df) == 0:
         return {'location': {'district': district, 'ward': ward, 'village': village},
@@ -432,6 +485,9 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
             'sector': c['sector'],
             'success_chance': str(c['success_category']),
             'existing_similar_businesses_in_area': c['existing_similar_businesses_in_area'],
+            'matches_your_experience': bool(c.get('matches_your_experience', False)),
+            'warning': c.get('warning'),
+            'model_version': 'LONeT v2.5',
             **report,
         })
 
