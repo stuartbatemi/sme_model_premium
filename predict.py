@@ -96,6 +96,17 @@ try:
     ACTIVITY_SKILL_MAP = _skills_hobbies.set_index('ISIC_Detailed')['_skill_set'].to_dict()
     ACTIVITY_HOBBY_MAP = _skills_hobbies.set_index('ISIC_Detailed')['_hobby_set'].to_dict()
 except FileNotFoundError:
+    # NOTE: this used to fail 100% silently — no log, no crash — which is
+    # exactly how "skills/hobbies dropdown is empty in prod, fine locally"
+    # went unnoticed for a whole deploy. If this ever fires again (file
+    # missing, not committed, wrong path, etc.), it's now loud on startup
+    # instead of quietly returning empty lists forever.
+    print(
+        f"[STARTUP WARNING] {MODEL_DIR}/activity_skills_hobbies.csv not found — "
+        "VALID_SKILLS and VALID_HOBBIES will be EMPTY, and the /skills and "
+        "/hobbies endpoints will return empty lists. Check that this file is "
+        "committed to git and present in the deployed image."
+    )
     SECTION_SKILL_INTENSITY = {}
     ACTIVITY_SKILL_MAP = {}
     ACTIVITY_HOBBY_MAP = {}
