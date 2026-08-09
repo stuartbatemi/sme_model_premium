@@ -1,8 +1,8 @@
 """
 features.py  —  Lonet 2.5
 ============
-BEGINNER EXPLANATION:
-This file takes your cleaned dataset (master_dar_final.csv — now the
+EXPLANATION:
+This file takes the cleaned dataset (sme_modelpremium_65252_dataset.csv — now the
 MERGED dataset: original census + 33,000 synthesized "lacking businesses"
 covering machinga, daladala, bajaji, bodaboda, water/kandoro sellers,
 masons, driving schools, etc.) and prepares it for machine learning.
@@ -22,7 +22,7 @@ WHAT'S NEW IN 2.5:
 - Trained on 65,251 rows instead of 32,251 (merged dataset).
 - Every ISIC_Detailed code now has ONE canonical bilingual name
   (Activity_Swahili / Activity_English), replacing 11,000+ inconsistent
-  free-text spellings (e.g. "USHONAJI" / "USHONAJI WA NGUO" / "TAILORING"
+  free-text spellings (e.g. "USHONAJI" / "USHONAJI WA NGUO" / "TAILFursaG"
   all collapse into one clear activity: "Ushonaji wa Nguo/Fundi Cherehani
   (Tailoring & Garment Manufacturing)").
 - Covers informal/street-economy activities that were missing before:
@@ -33,7 +33,7 @@ WHAT'S NEW IN 2.5:
 import pandas as pd
 import numpy as np
 
-DATA_PATH = './master_dar_final.csv'
+DATA_PATH = './sme_modelpremium_65252_dataset.csv'
 
 SECTOR_NAMES = {
     'A': 'Agriculture, forestry & fishing', 'B': 'Mining & quarrying',
@@ -50,7 +50,7 @@ SECTOR_NAMES = {
 # ------------------------------------------------------------------
 # AGE / GENDER SUITABILITY RULES  (PLACEHOLDER - SEE NOTE BELOW)
 # ------------------------------------------------------------------
-# BEGINNER EXPLANATION: Your SBR data does NOT contain the age or gender
+# EXPLANATION: Your SBR data does NOT contain the age or gender
 # of business owners, so the model CANNOT learn "which ages/genders do
 # well in which sectors" from this data alone.
 #
@@ -83,7 +83,7 @@ def load_data(path=DATA_PATH):
 
 def build_features(df):
     """
-    Adds engineered columns to the dataframe. Returns the dataframe
+    To adds engineered columns to the dataframe. Returns the dataframe
     with extra columns - does NOT remove any original columns.
 
     Safe to call even if these columns already exist in the input file
@@ -100,11 +100,12 @@ def build_features(df):
                         'District_Sector_Count', 'Log_Capital',
                         'Proxy_Monthly_Profit_TZS', 'Estimated_Monthly_Profit_TZS',
                         'Estimated_Annual_Profit_TZS', 'ROI_Percent_Per_Year',
-                        'Breakeven_Months', 'Success_Category']
+                        'Breakeven_Months', 'Success_Category',
+                        'skill_intensity_category']
     df = df.drop(columns=[c for c in engineered_cols if c in df.columns])
 
     # --- Census "working-age population" as a market-size proxy ---
-    # BEGINNER: we add up the 18-60 age columns (male+female) as a rough
+    #  we add up the 18-60 age columns (male+female) as a rough
     # "how many potential customers/workers are nearby" number.
     working_age_cols = ['Census_18-34_Male', 'Census_18-34_Female',
                          'Census_35-44_Male', 'Census_35-44_Female',
@@ -113,7 +114,7 @@ def build_features(df):
 
     # --- Saturation signal: how many businesses of this sector already
     # exist in this ward (or district, if ward unknown)? ---
-    # BEGINNER: this is the key number that lets us avoid recommending
+    #  this is the key number that lets us avoid recommending
     # "open a retail shop" in a ward that already has 500 retail shops.
     ward_counts = df.groupby(['Ward_Name', 'ISIC_Section']).size().rename('Ward_Sector_Count')
     df = df.merge(ward_counts, on=['Ward_Name', 'ISIC_Section'], how='left')
@@ -124,12 +125,27 @@ def build_features(df):
     # Log-transform capital (large money values -> easier for linear models)
     df['Log_Capital'] = np.log(df['Estimated_Startup_Capital_TZS'])
 
+    # --- Skill-intensity category: a broad description of what KIND of
+    # business this is (manual craft, trade/commerce, technical, etc).
+    # This is a property of the ACTIVITY itself (curated from real
+    # activity descriptions), not a claim about any specific owner -
+    # it's read from models/activity_skills_hobbies.csv, built by
+    # build_skills_hobbies.py. Falls back to 'trade_commerce' if that
+    # file isn't present yet (keeps this function safe to call before
+    # that file has been generated). ---
+    try:
+        skills_map = pd.read_csv('./models/activity_skills_hobbies.csv')[
+            ['ISIC_Detailed', 'skill_intensity_category']
+        ]
+        df = df.merge(skills_map, on='ISIC_Detailed', how='left')
+        df['skill_intensity_category'] = df['skill_intensity_category'].fillna('trade_commerce')
+    except FileNotFoundError:
+        df['skill_intensity_category'] = 'trade_commerce'
+
     return df
 
 
-# ------------------------------------------------------------------
-# TARGET VARIABLE  --  *** PLACEHOLDER - REPLACE WITH REAL DATA ***
-# ------------------------------------------------------------------
+
 # ------------------------------------------------------------------
 # TARGET VARIABLE  --  Expected Monthly Profit (TZS)
 # ------------------------------------------------------------------
@@ -169,8 +185,6 @@ def build_features(df):
 #
 #    Monthly_Profit = ANCHOR x Sector_Multiplier x Capital_Ratio^0.4 x Noise
 #
-# WHAT TO REPLACE LATER: once TRA/survey data arrives, replace this
-# whole function. Keep the output format: one TZS/month number per row.
 # ------------------------------------------------------------------
 
 NATIONAL_AVG_MONTHLY_PROFIT_TZS = 800_000  # 2025/26-adjusted anchor (see docstring)

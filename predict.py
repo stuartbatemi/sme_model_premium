@@ -1,7 +1,7 @@
 """
 predict.py
 ===========
-BEGINNER EXPLANATION:
+EXPLANATION:
 This is the "front door" of your system. It has two main functions:
 
   predict_path_a(...)  -> for someone who HAS a business idea.
@@ -80,6 +80,26 @@ location_lookup = pd.read_csv(f'{MODEL_DIR}/location_lookup.csv')
 saturation_lookup = pd.read_csv(f'{MODEL_DIR}/saturation_lookup.csv')
 activity_catalog = pd.read_csv(f'{MODEL_DIR}/activity_catalog.csv')
 
+# Section -> skill_intensity_category lookup (constant per ISIC_Section
+# by construction — see build_skills_hobbies.py). Needed to reconstruct
+# the same Stage-2 one-hot columns the model was trained on.
+try:
+    _skills_hobbies = pd.read_csv(f'{MODEL_DIR}/activity_skills_hobbies.csv')
+    SECTION_SKILL_INTENSITY = (
+        _skills_hobbies.groupby('ISIC_Section')['skill_intensity_category']
+        .first().to_dict()
+    )
+    _skills_hobbies['_skill_set'] = _skills_hobbies['related_skills'].fillna('').apply(
+        lambda s: set(s.split('|')) if s else set())
+    _skills_hobbies['_hobby_set'] = _skills_hobbies['related_hobbies'].fillna('').apply(
+        lambda s: set(s.split('|')) if s else set())
+    ACTIVITY_SKILL_MAP = _skills_hobbies.set_index('ISIC_Detailed')['_skill_set'].to_dict()
+    ACTIVITY_HOBBY_MAP = _skills_hobbies.set_index('ISIC_Detailed')['_hobby_set'].to_dict()
+except FileNotFoundError:
+    SECTION_SKILL_INTENSITY = {}
+    ACTIVITY_SKILL_MAP = {}
+    ACTIVITY_HOBBY_MAP = {}
+
 ALL_SECTORS = sorted(activity_catalog['ISIC_Section'].unique())
 
 
@@ -88,7 +108,7 @@ ALL_SECTORS = sorted(activity_catalog['ISIC_Section'].unique())
 # ------------------------------------------------------------------
 def financial_report(capital_tzs, monthly_profit_tzs):
     """
-    BEGINNER: These are standard small-business finance formulas:
+     These are standard small-business finance formulas:
       - Annual profit  = monthly profit x 12
       - ROI (%)        = (annual profit / capital) x 100
       - Break-even     = how many months until total profit = capital
@@ -163,13 +183,25 @@ def _build_feature_row(district, ward, isic_section, capital_tzs, workers=1):
     return pd.DataFrame([row])[STAGE1_COLS], sat_count
 
 
-def _predict_for_row(X_row):
+def _predict_for_row(X_row, isic_section=None):
     """Runs Stage 1 then Stage 2, returns monthly profit + success category."""
     log_profit_pred = stage1.predict(X_row)[0]
     monthly_profit = np.exp(log_profit_pred)
 
     X2 = X_row.copy()
     X2['Stage1_Predicted_LogProfit'] = log_profit_pred
+
+    # Add the skill-intensity one-hot columns Stage 2 was trained with -
+    # these describe the ACTIVITY's category (manual craft, technical,
+    # trade/commerce, etc), looked up by ISIC_Section, not user input.
+    skill_cat = SECTION_SKILL_INTENSITY.get(isic_section)
+    for col in STAGE2_COLS:
+        if col.startswith('skill_intensity_category_'):
+            X2[col] = 1 if col == f'skill_intensity_category_{skill_cat}' else 0
+
+    for col in STAGE2_COLS:
+        if col not in X2.columns:
+            X2[col] = 0
     X2 = X2[STAGE2_COLS]
 
     xgb_pred = xgb_model.predict(X2)[0]
@@ -224,7 +256,7 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
         capital_tzs = activity['Typical_Capital_TZS']
 
     X_row, sat_count = _build_feature_row(district, ward, isic_section, capital_tzs, workers)
-    monthly_profit, success_category = _predict_for_row(X_row)
+    monthly_profit, success_category = _predict_for_row(X_row, isic_section)
     report = financial_report(capital_tzs, monthly_profit)
 
     # Age/gender check
@@ -268,7 +300,9 @@ def predict_path_a(isic_detailed, district, ward=None, village=None,
 # ------------------------------------------------------------------
 def predict_path_b(district, ward=None, village=None, capital_tzs=None,
                     age=None, gender=None, workers=1, top_n=5,
-                    prior_experience_isic=None):
+                    prior_experience_isic=None, isic_section=None,
+                    skills=None, hobbies=None, risk_tolerance=None,
+                    frequency_penalty_isic=None):
     """
     Returns top_n recommended activities for this person, sorted
     High -> Medium -> Low, with High given the most slots, Medium
@@ -282,15 +316,44 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
     ISIC section get evaluated when more results are requested), so
     asking for 20 results draws from a wider slice of the 379-activity
     catalog instead of being capped at 18 (one per section).
+
+    isic_section: optional ISIC section letter (e.g. 'H' for Transport).
+    When set, recommendations are drawn ONLY from that sector — for
+    someone who already knows the sector they want (e.g. "transportation")
+    but not the specific business yet. Caller should validate this
+    against a real section code before calling (see api.py).
+    skills / hobbies: optional lists of tag strings (see GET /skills,
+        GET /hobbies). Activities tagged with a matching skill/hobby
+        get a ranking boost — curated keyword-based tag matching (see
+        build_skills_hobbies.py), not a learned outcome relationship.
+    risk_tolerance: optional one of 'very_low','low','average','high',
+        'very_high'. Shifts the High/Medium/Low mix shown.
+    frequency_penalty_isic: optional dict {isic_detailed: recent_count}
+        for soft-penalizing activities recommended a lot recently across
+        all users (Node backend computes this, model just applies it).
     """
+    skills_set = set(skills) if skills else set()
+    hobbies_set = set(hobbies) if hobbies else set()
+    sector_filtered = isic_section is not None
+
     # How many activities to evaluate per ISIC section, scaled to top_n.
-    # top_n=5  -> 2 per section (~36 candidates)
+    # top_n=5  -> 2 per section (~36 candidates across all sectors)
     # top_n=10 -> 3 per section (~54 candidates)
     # top_n=20 -> 5 per section (~90 candidates)
-    per_section = max(2, min(8, (top_n // 4) + 2))
+    # When restricted to ONE sector, there's no "spread across sectors"
+    # to manage — pull enough candidates from that single sector to
+    # cover top_n with real headroom, capped by how many activities
+    # that sector actually has.
+    if sector_filtered:
+        section_size = len(activity_catalog[activity_catalog['ISIC_Section'] == isic_section])
+        per_section = min(section_size, max(top_n * 2, 12))
+    else:
+        per_section = max(2, min(8, (top_n // 4) + 2))
 
     location_has_water = _has_water_access(district, ward)
     sorted_catalog = activity_catalog.sort_values('Count', ascending=False)
+    if sector_filtered:
+        sorted_catalog = sorted_catalog[sorted_catalog['ISIC_Section'] == isic_section]
 
     # GEOGRAPHY FIX: skip water-dependent activities (marine/lake fishing,
     # aquaculture) for any district/ward without real water access — so
@@ -329,7 +392,7 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
 
         cap = capital_tzs if capital_tzs is not None else act['Typical_Capital_TZS']
         X_row, sat_count = _build_feature_row(district, ward, isic_section, cap, workers)
-        monthly_profit, success_category = _predict_for_row(X_row)
+        monthly_profit, success_category = _predict_for_row(X_row, isic_section)
 
         # Score = predicted profit, penalised by how saturated the area already is
         saturation_penalty = 1.0 / (1.0 + sat_count)  # more existing businesses -> lower score
@@ -370,13 +433,41 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
     elif len(cand_df) > 0:
         cand_df['matches_your_experience'] = False
 
+    # ── Skills / hobbies boost ──────────────────────────────────────
+    # Softer than the experience boost (+15% vs +25%) since this is a
+    # curated tag match, not direct lived experience in the activity.
+    if len(cand_df) > 0:
+        if skills_set:
+            cand_df['matches_your_skills'] = cand_df['isic_detailed'].map(
+                lambda i: bool(ACTIVITY_SKILL_MAP.get(i, set()) & skills_set))
+            cand_df.loc[cand_df['matches_your_skills'], 'score'] *= 1.15
+        else:
+            cand_df['matches_your_skills'] = False
+        if hobbies_set:
+            cand_df['matches_your_hobbies'] = cand_df['isic_detailed'].map(
+                lambda i: bool(ACTIVITY_HOBBY_MAP.get(i, set()) & hobbies_set))
+            cand_df.loc[cand_df['matches_your_hobbies'], 'score'] *= 1.15
+        else:
+            cand_df['matches_your_hobbies'] = False
+
+    # ── Recommendation-frequency penalty ─────────────────────────────
+    # Activities recommended a lot recently (system-wide — the Node
+    # backend tracks this) get scaled down proportionally, a soft
+    # penalty not a hard exclusion.
+    if frequency_penalty_isic and len(cand_df) > 0:
+        max_freq = max(frequency_penalty_isic.values()) if frequency_penalty_isic else 0
+        if max_freq > 0:
+            def _freq_scale(isic):
+                count = frequency_penalty_isic.get(isic, 0)
+                return 1.0 - 0.4 * (count / max_freq)
+            cand_df['score'] *= cand_df['isic_detailed'].map(_freq_scale)
 
     if len(cand_df) == 0:
         return {'location': {'district': district, 'ward': ward, 'village': village},
                 'recommendations': []}
 
     # ----------------------------------------------------------------
-    # BEGINNER: "High/Medium/Low" here is RELATIVE to the other options
+    #  "High/Medium/Low" here is RELATIVE to the other options
     # being shown to THIS person (not the whole dataset). This matters
     # because someone with a lot of capital will see lower ROI% across
     # the board than someone with little capital - without this, almost
@@ -407,7 +498,15 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
     # first), rather than rounding each share independently — which can
     # overshoot top_n (e.g. top_n=3 -> 2+1+1=4 if each share is rounded
     # up separately).
-    raw_shares = {'High': top_n * 0.50, 'Medium': top_n * 0.30, 'Low': top_n * 0.20}
+    RISK_SHARES = {
+        'very_low':  {'High': 0.85, 'Medium': 0.15, 'Low': 0.00},
+        'low':       {'High': 0.65, 'Medium': 0.25, 'Low': 0.10},
+        'average':   {'High': 0.50, 'Medium': 0.30, 'Low': 0.20},
+        'high':      {'High': 0.35, 'Medium': 0.35, 'Low': 0.30},
+        'very_high': {'High': 0.25, 'Medium': 0.35, 'Low': 0.40},
+    }
+    shares = RISK_SHARES.get(risk_tolerance, RISK_SHARES['average'])
+    raw_shares = {k: top_n * v for k, v in shares.items()}
     target_counts = {k: int(v) for k, v in raw_shares.items()}
     remainder = top_n - sum(target_counts.values())
     for k in sorted(raw_shares, key=lambda k: raw_shares[k] - target_counts[k], reverse=True):
@@ -436,7 +535,11 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
     # the same). Without a cap, one section can fill an entire tier with
     # near-duplicates. Capping how many picks come from the same section
     # within a tier keeps the list genuinely varied.
-    max_per_section_per_tier = max(2, top_n // 6)
+    # NOT applied when the caller already restricted candidates to a
+    # single sector on purpose (isic_section filter) — capping "how many
+    # per section" would be self-defeating when there's only one section
+    # in play; it would silently return far fewer than top_n.
+    max_per_section_per_tier = top_n if sector_filtered else max(2, top_n // 6)
 
     def pick_with_section_cap(subset_df, n_take):
         if n_take <= 0:
@@ -481,11 +584,14 @@ def predict_path_b(district, ward=None, village=None, capital_tzs=None,
     for _, c in chosen.iterrows():
         report = financial_report(c['capital_tzs'], c['monthly_profit'])
         results.append({
+            'isic_detailed': int(c['isic_detailed']),
             'activity': c['activity'],
             'sector': c['sector'],
             'success_chance': str(c['success_category']),
             'existing_similar_businesses_in_area': c['existing_similar_businesses_in_area'],
             'matches_your_experience': bool(c.get('matches_your_experience', False)),
+            'matches_your_skills': bool(c.get('matches_your_skills', False)),
+            'matches_your_hobbies': bool(c.get('matches_your_hobbies', False)),
             'warning': c.get('warning'),
             'model_version': 'LONeT v2.5',
             **report,

@@ -60,7 +60,13 @@
     "District_Name_Kinondoni",
     "District_Name_Temeke",
     "District_Name_Ubungo",
-    "Stage1_Predicted_LogProfit"
+    "Stage1_Predicted_LogProfit",
+    "skill_intensity_category_agricultural",
+    "skill_intensity_category_manual_craft",
+    "skill_intensity_category_professional_office",
+    "skill_intensity_category_service_hospitality",
+    "skill_intensity_category_technical_specialized",
+    "skill_intensity_category_trade_commerce"
   ],
   "label_map": {
     "Low": 0,

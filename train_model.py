@@ -1,7 +1,7 @@
 """
 train_model.py  —  Lonet 2.5
 ===============
-BEGINNER EXPLANATION:
+ EXPLANATION:
 This trains your TWO-STAGE model:
 
   STAGE 1 (Multiple Linear Regression):
@@ -19,7 +19,7 @@ This trains your TWO-STAGE model:
     - Low    = bottom third
 
 WHAT'S NEW IN 2.5:
-  - Trained on master_dar_final.csv = the MERGED dataset (65,251 rows):
+  - Trained on the MERGED dataset (65,251 rows):
     the original 32,251-row government census PLUS 33,000 synthesized
     rows covering machinga, daladala/bajaji/bodaboda, kandoro water
     sellers, masons, driving schools, street vendors, fishermen, and
@@ -72,7 +72,7 @@ df['Ward_Sector_Count'] = df['Ward_Sector_Count'].fillna(0)
 # ------------------------------------------------------------------
 # 2. Build the feature matrix (X)
 # ------------------------------------------------------------------
-# BEGINNER: One-hot encoding turns a category like ISIC_Section='G'
+#  One-hot encoding turns a category like ISIC_Section='G'
 # into a set of 0/1 columns, e.g. "Is_Sector_G = 1, Is_Sector_C = 0, ..."
 # Models can only do math with numbers, so this is required.
 
@@ -106,6 +106,16 @@ print("      observed profit. Replace with TRA/survey data when available.")
 df['Stage1_Predicted_LogProfit'] = stage1.predict(X)
 X_stage2 = X.copy()
 X_stage2['Stage1_Predicted_LogProfit'] = df['Stage1_Predicted_LogProfit']
+
+# skill_intensity_category is added to STAGE 2 ONLY, not Stage 1 - it
+# describes what KIND of business this is (manual craft, trade/commerce,
+# technical, etc), which is real, disclosed, curated metadata about the
+# activity itself (see build_skills_hobbies.py) - not something that
+# should change Stage 1's profit-estimate formula, which has its own
+# separate, already-documented methodology.
+skill_dummies = pd.get_dummies(df[['skill_intensity_category']], columns=['skill_intensity_category'])
+X_stage2 = pd.concat([X_stage2, skill_dummies], axis=1)
+stage2_feature_columns = X_stage2.columns.tolist()
 
 # ------------------------------------------------------------------
 # 4. Build the Success Category target (High / Medium / Low) from ROI

@@ -1,0 +1,380 @@
+ISIC_Detailed,MainActivityDescription,ISIC_Section,related_skills,related_hobbies,skill_intensity_category
+111,"Kilimo cha Nafaka na Mbegu za Mafuta (Growing of Cereals, Leguminous Crops & Oil Seeds)",A,farming_agriculture,outdoors_nature|farming_gardening,agricultural
+112,Kilimo cha Mpunga (Growing of Rice),A,farming_agriculture,outdoors_nature|farming_gardening,agricultural
+113,"Kilimo cha Mboga, Mizizi na Matikiti (Growing of Vegetables, Roots & Tubers)",A,farming_agriculture,outdoors_nature|farming_gardening,agricultural
+119,Kilimo cha Mazao Mengine ya Muda Mfupi (Growing of Other Non-Perennial Crops),A,farming_agriculture,farming_gardening|outdoors_nature,agricultural
+122,Kilimo cha Matunda ya Joto (Growing of Tropical & Subtropical Fruits),A,farming_agriculture,outdoors_nature|farming_gardening,agricultural
+125,Kilimo cha Matunda na Karanga za Miti (Growing of Tree & Bush Fruits and Nuts),A,farming_agriculture,outdoors_nature|farming_gardening,agricultural
+127,Uuzaji wa Kahawa na Chai (Sale of Coffee & Tea Crops),A,sales_customer_service,farming_gardening,agricultural
+128,Kilimo cha Viungo na Mimea ya Dawa (Growing of Spices & Pharmaceutical Crops),A,farming_agriculture|health_caregiving,outdoors_nature|farming_gardening,agricultural
+130,Uzalishaji wa Miche (Plant Propagation/Nursery),A,farming_agriculture,farming_gardening,agricultural
+141,Ufugaji wa Ng'ombe (Raising of Cattle & Buffaloes),A,livestock_animal,animals_pets,agricultural
+145,Ufugaji wa Nguruwe (Raising of Swine/Pigs),A,livestock_animal,animals_pets,agricultural
+146,Ufugaji wa Kuku (Raising of Poultry),A,livestock_animal,animals_pets,agricultural
+149,"Ufugaji wa Wanyama Wengine - Nyuki/Sungura (Raising of Other Animals - Bees, Rabbits etc.)",A,livestock_animal,animals_pets,agricultural
+150,Kilimo Mseto (Mixed Farming),A,farming_agriculture,farming_gardening|outdoors_nature,agricultural
+161,Huduma za Kusaidia Uzalishaji wa Mazao (Support Activities for Crop Production),A,farming_agriculture,farming_gardening,agricultural
+162,Huduma za Kusaidia Ufugaji (Support Activities for Animal Production),A,livestock_animal,animals_pets,agricultural
+163,Shughuli za Baada ya Mavuno (Post-Harvest Crop Activities),A,farming_agriculture,farming_gardening,agricultural
+164,Uchakataji wa Mbegu (Seed Processing for Propagation),A,farming_agriculture,farming_gardening,agricultural
+170,Uwindaji na Biashara ya Ngozi (Hunting & Trade of Hides/Skins),A,sales_customer_service,farming_gardening,agricultural
+210,Utunzaji wa Misitu (Silviculture & Forestry Activities),A,farming_agriculture,farming_gardening,agricultural
+220,Ukataji Miti (Logging),A,farming_agriculture,farming_gardening,agricultural
+230,Ukusanyaji wa Mazao ya Misitu (Gathering of Non-Wood Forest Products),A,farming_agriculture|carpentry_woodwork,farming_gardening,agricultural
+240,Huduma za Kusaidia Misitu (Support Services to Forestry),A,farming_agriculture,farming_gardening,agricultural
+311,Uvuvi wa Baharini (Marine Fishing),A,fishing_aquaculture,outdoors_nature,agricultural
+312,Uvuvi wa Maji Baridi (Freshwater Fishing),A,fishing_aquaculture,outdoors_nature,agricultural
+321,Ufugaji wa Samaki Baharini (Marine Aquaculture),A,livestock_animal|fishing_aquaculture,animals_pets,agricultural
+322,Ufugaji wa Samaki Maji Baridi (Freshwater Aquaculture),A,livestock_animal|fishing_aquaculture,animals_pets,agricultural
+510,Uchimbaji wa Makaa ya Mawe (Mining of Hard Coal),B,handicrafts_artisan,outdoors_nature,agricultural
+610,Uchimbaji wa Mafuta Ghafi (Extraction of Crude Petroleum),B,handicrafts_artisan,outdoors_nature,agricultural
+620,Uchimbaji wa Gesi Asilia (Extraction of Natural Gas),B,handicrafts_artisan,outdoors_nature,agricultural
+729,Uchimbaji wa Madini ya Chuma na Mengine (Mining of Other Metal Ores),B,welding_metalwork,outdoors_nature,agricultural
+810,"Uchimbaji wa Mawe, Mchanga na Udongo (Quarrying of Stone, Sand & Clay)",B,handicrafts_artisan,outdoors_nature,agricultural
+891,Uchimbaji wa Madini ya Kemikali (Mining of Chemical Minerals),B,handicrafts_artisan,outdoors_nature,agricultural
+893,Uzalishaji wa Chumvi (Manufacturing/Extraction of Salt),B,handicrafts_artisan,outdoors_nature,agricultural
+899,Uchimbaji wa Madini Mengineyo (Other Mining & Quarrying n.e.c.),B,handicrafts_artisan,outdoors_nature,agricultural
+910,Huduma za Kusaidia Uchimbaji wa Mafuta na Gesi (Support Activities for Petroleum & Gas Extraction),B,handicrafts_artisan,outdoors_nature,agricultural
+990,Huduma za Kusaidia Uchimbaji Madini Mengine (Support Activities for Other Mining & Quarrying),B,handicrafts_artisan,outdoors_nature,agricultural
+1010,Uchakataji wa Nyama (Processing & Preserving of Meat),C,handicrafts_artisan,arts_crafts,manual_craft
+1020,"Uchakataji wa Samaki (Processing & Preserving of Fish, Crustaceans & Molluscs)",C,fishing_aquaculture,arts_crafts,manual_craft
+1030,Uchakataji wa Matunda na Mboga - Korosho n.k. (Processing & Preserving of Fruit & Vegetables incl. Cashew Nuts),C,handicrafts_artisan,arts_crafts,manual_craft
+1040,Utengenezaji wa Mafuta ya Kupikia/Nazi (Manufacture of Vegetable & Animal Oils and Fats),C,livestock_animal,animals_pets,manual_craft
+1050,Uchakataji wa Maziwa (Manufacture of Dairy Products),C,handicrafts_artisan,arts_crafts,manual_craft
+1061,Usagaji wa Nafaka (Grain Milling),C,handicrafts_artisan,arts_crafts,manual_craft
+1062,Uchakataji wa Vyakula vya Wanyama (Manufacture of Starch Products/Animal Feed Inputs),C,livestock_animal,animals_pets,manual_craft
+1071,Utengenezaji wa Mikate na Keki (Manufacture of Bakery Products - Bread & Cakes),C,cooking_food_prep,cooking_food,manual_craft
+1072,Utengenezaji wa Sukari (Manufacture of Sugar),C,handicrafts_artisan,arts_crafts,manual_craft
+1073,"Utengenezaji wa Kakao na Pipi (Manufacture of Cocoa, Chocolate & Sugar Confectionery)",C,handicrafts_artisan,arts_crafts,manual_craft
+1074,"Utengenezaji wa Tambi/Pasta (Manufacture of Macaroni, Noodles & Pasta Products)",C,handicrafts_artisan,arts_crafts,manual_craft
+1075,Utengenezaji wa Vyakula Tayari Kuliwa (Manufacture of Prepared Meals & Dishes),C,handicrafts_artisan,arts_crafts,manual_craft
+1079,Uchakataji wa Vyakula Vingine (Manufacture of Other Food Products n.e.c.),C,cooking_food_prep,cooking_food,manual_craft
+1080,Utengenezaji wa Chakula cha Mifugo (Manufacture of Prepared Animal Feeds),C,livestock_animal|cooking_food_prep,animals_pets|cooking_food,manual_craft
+1101,Utengenezaji wa Pombe za Kienyeji (Manufacture of Local/Distilled Spirits),C,handicrafts_artisan,arts_crafts,manual_craft
+1102,Utengenezaji wa Mvinyo (Manufacture of Wines),C,handicrafts_artisan,arts_crafts,manual_craft
+1103,Utengenezaji wa Bia (Manufacture of Malt Liquors/Beer),C,handicrafts_artisan,arts_crafts,manual_craft
+1104,Utengenezaji na Uuzaji wa Maji ya Chupa/Vinywaji (Manufacture & Sale of Bottled Water/Soft Drinks),C,sales_customer_service,arts_crafts,manual_craft
+1200,Utengenezaji wa Tumbaku/Sigara (Manufacture of Tobacco Products),C,handicrafts_artisan,arts_crafts,manual_craft
+1311,Usokotaji wa Nyuzi na Pamba (Spinning of Textile Fibres/Yarn),C,handicrafts_artisan,arts_crafts,manual_craft
+1312,Uchapaji wa Nguo Kiwandani (Textile Weaving Mills),C,tailoring_garment,fashion_style,manual_craft
+1313,"Uchapishaji wa Batiki na Vitambaa (Finishing of Textiles - Batiki, Embroidery)",C,handicrafts_artisan,arts_crafts,manual_craft
+1391,Utengenezaji wa Vitambaa vya Sindano (Manufacture of Knitted & Crocheted Fabrics),C,handicrafts_artisan,arts_crafts,manual_craft
+1392,"Ushonaji wa Vyandarua na Magunia (Manufacture of Made-Up Textile Articles - Nets, Sacks)",C,tailoring_garment,fashion_style,manual_craft
+1393,Utengenezaji wa Nyavu na Mikeka (Manufacture of Carpets & Rugs / Fishing Nets),C,fishing_aquaculture,outdoors_nature,manual_craft
+1394,"Utengenezaji wa Kamba (Manufacture of Cordage, Rope & Twine)",C,handicrafts_artisan,arts_crafts,manual_craft
+1399,Utengenezaji wa Vitambaa Vingine (Manufacture of Other Textiles n.e.c.),C,handicrafts_artisan,arts_crafts,manual_craft
+1410,Ushonaji wa Nguo/Fundi Cherehani (TailFursag & Garment Manufacturing),C,tailoring_garment|handicrafts_artisan,fashion_style|arts_crafts,manual_craft
+1420,Utengenezaji wa Bidhaa za Ngozi ya Manyoya (Manufacture of Articles of Fur),C,handicrafts_artisan,arts_crafts,manual_craft
+1430,Ufumaji wa Mavazi (Manufacture of Knitted & Crocheted Apparel),C,handicrafts_artisan,arts_crafts,manual_craft
+1512,"Utengenezaji wa Mabegi na Mikoba (Manufacture of Luggage, Handbags & Saddlery)",C,handicrafts_artisan,arts_crafts,manual_craft
+1520,Utengenezaji wa Viatu (Manufacture of Footwear),C,handicrafts_artisan,arts_crafts,manual_craft
+1610,Uchanaji na Uchakataji wa Mbao (Sawmilling & Planing of Wood),C,carpentry_woodwork,building_diy,manual_craft
+1621,Utengenezaji wa Mbao Bapa/Veneer (Manufacture of Veneer Sheets & Wood Panels),C,carpentry_woodwork,building_diy,manual_craft
+1622,Useremala - Milango na Samani za Mbao (Carpentry - Builders' Joinery & Wood Furniture Parts),C,carpentry_woodwork,building_diy,manual_craft
+1623,Utengenezaji wa Majeneza (Manufacture of Coffins/Wooden Containers),C,handicrafts_artisan,arts_crafts,manual_craft
+1629,Utengenezaji wa Bidhaa za Mianzi na Mikeka (Manufacture of Other Wood/Cork/Bamboo Products),C,carpentry_woodwork,arts_crafts,manual_craft
+1701,"Utengenezaji wa Karatasi (Manufacture of Pulp, Paper & Paperboard)",C,handicrafts_artisan,arts_crafts,manual_craft
+1702,Utengenezaji wa Vifungashio vya Karatasi/Boksi (Manufacture of Corrugated Paper & Boxes),C,handicrafts_artisan,arts_crafts,manual_craft
+1709,Utengenezaji wa Bidhaa Nyingine za Karatasi (Manufacture of Other Paper & Paperboard Articles),C,handicrafts_artisan,arts_crafts,manual_craft
+1811,Uchapishaji (Printing),C,handicrafts_artisan,arts_crafts,manual_craft
+1812,Huduma Zinazohusiana na Uchapishaji (Service Activities Related to Printing),C,handicrafts_artisan,arts_crafts,manual_craft
+1814,Uchapishaji wa Michoro ya 3D (3D Printing & Modelling),C,handicrafts_artisan,arts_crafts,manual_craft
+1820,Unakili wa Vyombo vya Habari (Reproduction of Recorded Media),C,creative_media,photography_media,manual_craft
+1910,Utengenezaji wa Majiko/Mafuta Yaliyosafishwa (Manufacture of Stoves/Coke & Refined Petroleum Products),C,handicrafts_artisan,arts_crafts,manual_craft
+1920,Utengenezaji wa Mafuta Yaliyosafishwa (Manufacture of Refined Petroleum Products),C,handicrafts_artisan,arts_crafts,manual_craft
+2011,Utengenezaji wa Kemikali za Msingi (Manufacture of Basic Chemicals),C,handicrafts_artisan,arts_crafts,manual_craft
+2012,Utengenezaji wa Mbolea (Manufacture of Fertilizers & Nitrogen Compounds),C,handicrafts_artisan,arts_crafts,manual_craft
+2013,Utengenezaji wa Plastiki Ghafi (Manufacture of Plastics in Primary Forms),C,handicrafts_artisan,arts_crafts,manual_craft
+2021,Utengenezaji wa Viwatilifu (Manufacture of Pesticides & Agrochemicals),C,handicrafts_artisan,arts_crafts,manual_craft
+2022,"Utengenezaji wa Rangi (Manufacture of Paints, Varnishes & Coatings)",C,handicrafts_artisan,arts_crafts,manual_craft
+2023,"Utengenezaji wa Sabuni na Vipodozi (Manufacture of Soap, Detergents & Cosmetics)",C,handicrafts_artisan,arts_crafts,manual_craft
+2029,Utengenezaji wa Kemikali Nyingine (Manufacture of Other Chemical Products n.e.c.),C,handicrafts_artisan,arts_crafts,manual_craft
+2030,Utengenezaji wa Nyuzi Bandia (Manufacture of Man-Made Fibres),C,handicrafts_artisan,arts_crafts,manual_craft
+2100,Utengenezaji wa Dawa za Binadamu (Manufacture of Pharmaceuticals & Medicinal Products),C,health_caregiving,arts_crafts,manual_craft
+2211,Utengenezaji wa Matairi ya Mpira (Manufacture of Rubber Tyres & Tubes),C,handicrafts_artisan,arts_crafts,manual_craft
+2219,Utengenezaji wa Bidhaa Nyingine za Mpira (Manufacture of Other Rubber Products),C,handicrafts_artisan,arts_crafts,manual_craft
+2220,Utengenezaji wa Bidhaa za Plastiki (Manufacture of Plastics Products),C,handicrafts_artisan,arts_crafts,manual_craft
+2310,Utengenezaji wa Vioo (Manufacture of Glass & Glass Products),C,handicrafts_artisan,arts_crafts,manual_craft
+2392,Utengenezaji wa Vifaa vya Ujenzi vya Udongo (Manufacture of Clay Building Materials),C,masonry_construction,building_diy,manual_craft
+2393,Utengenezaji wa Majiko ya Udongo (Manufacture of Clay/Ceramic Stoves),C,handicrafts_artisan,arts_crafts,manual_craft
+2394,"Utengenezaji wa Saruji na Jasi (Manufacture of Cement, Lime & Gypsum)",C,masonry_construction,arts_crafts,manual_craft
+2395,Utengenezaji wa Matofali/Tofali (Manufacture of Concrete/Cement Bricks & Blocks),C,masonry_construction,arts_crafts,manual_craft
+2396,"Uchongaji wa Mawe (Cutting, Shaping & Finishing of Stone)",C,handicrafts_artisan,arts_crafts,manual_craft
+2399,Utengenezaji wa Bidhaa za Madini Yasiyo ya Metali (Manufacture of Other Non-Metallic Mineral Products),C,handicrafts_artisan,arts_crafts,manual_craft
+2410,Utengenezaji wa Chuma na Mabati (Manufacture of Basic Iron & Steel/Roofing Sheets),C,welding_metalwork,arts_crafts,manual_craft
+2420,Usafishaji wa Madini ya Thamani (Manufacture/Refining of Precious Metals - Gold),C,handicrafts_artisan,arts_crafts,manual_craft
+2431,Utengenezaji wa Bidhaa za Chuma na Aluminium (Casting of Iron & Aluminium Products),C,welding_metalwork,arts_crafts,manual_craft
+2432,"Utengenezaji wa Vitanda na Malango ya Chuma (Casting of Steel - Beds, Gates)",C,welding_metalwork,arts_crafts,manual_craft
+2511,Ufundi Chuma/Useremala wa Chuma (Metal Welding & Fabrication of Structural Products),C,welding_metalwork|handicrafts_artisan|carpentry_woodwork,building_diy|arts_crafts,manual_craft
+2512,"Utengenezaji wa Matanki ya Chuma (Manufacture of Tanks, Reservoirs & Metal Containers)",C,welding_metalwork,arts_crafts,manual_craft
+2591,"Uchomeleaji na Utengenezaji wa Vyuma (Forging, Pressing & Stamping of Metal)",C,welding_metalwork,arts_crafts,manual_craft
+2592,Utengenezaji wa Malango/Pikipiki kwa Chuma (Treatment & Coating of Metals/Metal Gates),C,welding_metalwork,arts_crafts,manual_craft
+2593,"Utengenezaji wa Funguo na Vifaa vya Chuma (Manufacture of Cutlery, Hand Tools & Hardware)",C,welding_metalwork,arts_crafts,manual_craft
+2599,Utengenezaji wa Bidhaa Nyingine za Chuma (Manufacture of Other Fabricated Metal Products n.e.c.),C,welding_metalwork,arts_crafts,manual_craft
+2610,Utengenezaji wa Vifaa vya Elektroniki (Manufacture of Electronic Components & Boards),C,electrical_electronics,technology_gadgets,manual_craft
+2620,Utengenezaji wa Kompyuta (Manufacture of Computers & Peripheral Equipment),C,ict_computer,technology_gadgets,manual_craft
+2630,Utengenezaji wa Vifaa vya Mawasiliano (Manufacture of Communication Equipment),C,handicrafts_artisan,arts_crafts,manual_craft
+2640,Utengenezaji wa Vifaa vya Elektroniki vya Nyumbani (Manufacture of Consumer Electronics),C,electrical_electronics,technology_gadgets,manual_craft
+2651,Utengenezaji wa Vifaa vya Kupima (Manufacture of Measuring & Testing Equipment),C,handicrafts_artisan,arts_crafts,manual_craft
+2660,Utengenezaji wa Vifaa vya Tiba na Mionzi (Manufacture of Irradiation & Medical Equipment),C,health_caregiving,arts_crafts,manual_craft
+2670,Utengenezaji wa Vifaa vya Picha (Manufacture of Optical Instruments & Photographic Equipment),C,handicrafts_artisan,photography_media,manual_craft
+2710,"Utengenezaji wa Mota na Jenereta (Manufacture of Electric Motors, Generators & Transformers)",C,electrical_electronics,arts_crafts,manual_craft
+2720,Utengenezaji wa Betri (Manufacture of Batteries & Accumulators),C,handicrafts_artisan,arts_crafts,manual_craft
+2731,Utengenezaji wa Kebo za Fibre Optic (Manufacture of Fibre Optic Cables),C,handicrafts_artisan,arts_crafts,manual_craft
+2732,Utengenezaji wa Nyaya/Kebo (Manufacture of Insulated Wire & Cable),C,handicrafts_artisan,arts_crafts,manual_craft
+2733,Utengenezaji wa Vifaa vya Waya (Manufacture of Wiring Devices),C,handicrafts_artisan,arts_crafts,manual_craft
+2740,Utengenezaji wa Vifaa vya Mwanga (Manufacture of Electric Lighting Equipment),C,electrical_electronics,arts_crafts,manual_craft
+2750,Utengenezaji wa Majiko ya Umeme/Mkaa (Manufacture of Domestic Appliances - Stoves),C,electrical_electronics,arts_crafts,manual_craft
+2790,Utengenezaji wa Vifaa vya Umeme Vingine (Manufacture of Other Electrical Equipment n.e.c.),C,electrical_electronics,arts_crafts,manual_craft
+2811,Utengenezaji wa Mota na Turbines (Manufacture of Engines & Turbines),C,handicrafts_artisan,arts_crafts,manual_craft
+2813,"Utengenezaji wa Pampu na Mabomba (Manufacture of Pumps, Compressors, Taps & Valves)",C,plumbing,arts_crafts,manual_craft
+2815,"Utengenezaji wa Vifaa vya Kuzungusha (Manufacture of Bearings, Gears & Transmission Parts)",C,handicrafts_artisan,arts_crafts,manual_craft
+2816,Utengenezaji wa Vifaa vya Kupandisha (Manufacture of Lifting & Handling Equipment),C,handicrafts_artisan,arts_crafts,manual_craft
+2817,Utengenezaji wa Vifaa vya Ofisi (Manufacture of Office Machinery & Equipment),C,handicrafts_artisan,arts_crafts,manual_craft
+2819,Utengenezaji wa Mashine za Matumizi ya Jumla (Manufacture of Other General-Purpose Machinery),C,handicrafts_artisan,arts_crafts,manual_craft
+2821,Utengenezaji wa Mashine za Kilimo (Manufacture of Agricultural & Forestry Machinery),C,farming_agriculture,outdoors_nature|farming_gardening,manual_craft
+2822,Utengenezaji wa Mashine za Kuunda Chuma (Manufacture of Metal-Forming Machinery),C,welding_metalwork,arts_crafts,manual_craft
+2823,Utengenezaji wa Mashine za Madini (Manufacture of Machinery for Metallurgy),C,handicrafts_artisan,arts_crafts,manual_craft
+2824,Utengenezaji wa Mashine za Ujenzi (Manufacture of Construction Machinery),C,masonry_construction,building_diy,manual_craft
+2825,Utengenezaji wa Mashine za Vyakula/Kuosha (Manufacture of Food/Beverage/Tobacco Processing Machinery),C,cooking_food_prep,cooking_food,manual_craft
+2829,Utengenezaji wa Mashine Maalum (Manufacture of Other Special-Purpose Machinery),C,handicrafts_artisan,arts_crafts,manual_craft
+2830,Utengenezaji/Uuzaji wa Vifaa vya Drone (Manufacture/Sale of Agricultural Drone Equipment),C,sales_customer_service,arts_crafts,manual_craft
+2910,Utengenezaji wa Magari (Manufacture of Motor Vehicles),C,handicrafts_artisan,arts_crafts,manual_craft
+2920,Utengenezaji wa Miili ya Magari (Manufacture of Bodies/Coachwork for Motor Vehicles),C,handicrafts_artisan,arts_crafts,manual_craft
+2930,Utengenezaji wa Vipuri vya Magari (Manufacture of Parts & Accessories for Motor Vehicles),C,handicrafts_artisan,arts_crafts,manual_craft
+3011,Ujenzi wa Boti na Vyombo vya Maji (Building of Ships & Floating Structures),C,masonry_construction,building_diy,manual_craft
+3091,Utengenezaji wa Pikipiki (Manufacture/Assembly of Motorcycles),C,handicrafts_artisan,arts_crafts,manual_craft
+3092,Utengenezaji wa Baiskeli (Manufacture of Bicycles & Invalid Carriages),C,handicrafts_artisan,arts_crafts,manual_craft
+3099,Utengenezaji wa Vyombo Vingine vya Usafiri (Manufacture of Other Transport Equipment n.e.c.),C,driving_transport,travel_hospitality,manual_craft
+3100,Utengenezaji wa Samani/Fenicha (Manufacture of Furniture),C,carpentry_woodwork,arts_crafts,manual_craft
+3211,Usonara - Vito vya Madini (Manufacture of Jewellery),C,handicrafts_artisan,arts_crafts,manual_craft
+3212,Uuzaji wa Vito vya Bandia (Manufacture of Imitation Jewellery),C,sales_customer_service,arts_crafts,manual_craft
+3230,Utengenezaji wa Vinyago vya Watoto (Manufacture of Toys & Games),C,handicrafts_artisan,arts_crafts,manual_craft
+3240,Uchongaji wa Vinyago (Manufacture of Carvings & Curios),C,handicrafts_artisan,arts_crafts,manual_craft
+3250,Utengenezaji wa Vifaa vya Hospitali (Manufacture of Medical & Dental Instruments),C,health_caregiving,arts_crafts,manual_craft
+3290,Utengenezaji Mwingine n.e.c. (Other Manufacturing n.e.c.),C,handicrafts_artisan,arts_crafts,manual_craft
+3311,Ukarabati wa Bidhaa za Chuma (Repair of Fabricated Metal Products),C,welding_metalwork,building_diy,manual_craft
+3312,Ukarabati wa Mitambo ya Viwanda (Repair of Industrial Machinery),C,mechanical_vehicle,vehicles_mechanics|building_diy,manual_craft
+3313,Ukarabati wa Vifaa vya Elektroniki/Kompyuta (Repair of Electronic & Computer Equipment),C,ict_computer|electrical_electronics,technology_gadgets|building_diy,manual_craft
+3314,Ukarabati wa Vifaa vya Umeme (Repair of Electrical Equipment),C,electrical_electronics,building_diy,manual_craft
+3319,Ukarabati wa Vifaa Vingine (Repair of Other Equipment),C,handicrafts_artisan,building_diy,manual_craft
+3320,Usimikaji wa Mitambo ya Viwanda (Installation of Industrial Machinery & Equipment),C,mechanical_vehicle,vehicles_mechanics,manual_craft
+3510,"Uzalishaji na Usambazaji wa Umeme (Electric Power Generation, Transmission & Distribution)",D,electrical_electronics,technology_gadgets,technical_specialized
+3520,Usambazaji wa Gesi (Manufacture & Distribution of Gas Fuels),D,electrical_electronics,technology_gadgets,technical_specialized
+3530,Uchajiaji wa Magari ya Umeme/Hewa Baridi (EV Charging/Steam & Air Conditioning Supply),D,electrical_electronics,technology_gadgets,technical_specialized
+3600,"Usambazaji wa Maji Safi (Water Collection, Treatment & Supply incl. Kandoro Vendors)",E,plumbing,building_diy,technical_specialized
+3700,Huduma za Maji Taka (Sewerage),E,plumbing,building_diy,technical_specialized
+3811,Ukusanyaji wa Taka Zisizo Hatari (Collection of Non-Hazardous Waste),E,plumbing,building_diy,technical_specialized
+3812,Ukusanyaji wa Taka Hatari (Collection of Hazardous Waste),E,plumbing,building_diy,technical_specialized
+3821,Uchakataji na Utupaji wa Taka Zisizo Hatari/Mboji (Treatment & Disposal of Non-Hazardous Waste/Composting),E,plumbing,building_diy,technical_specialized
+3822,Uchakataji na Utupaji wa Taka Hatari (Treatment & Disposal of Hazardous Waste),E,plumbing,building_diy,technical_specialized
+3830,Urejeshaji wa Taka kwa Bidhaa Mpya (Materials Recovery/Recycling),E,plumbing,building_diy,technical_specialized
+3832,Ukusanyaji wa Vyuma Chakavu (Scrap Metal Recovery/Recycling),E,welding_metalwork,building_diy,technical_specialized
+3900,Huduma za Usafi wa Mazingira (Remediation & Other Waste Management Services),E,marketing_management,outdoors_nature,technical_specialized
+4100,Ujenzi wa Majengo (Construction of Buildings - Mason/Bricklayer Work),F,masonry_construction,building_diy,manual_craft
+4210,Ujenzi wa Barabara na Reli (Construction of Roads & Railways),F,masonry_construction,building_diy,manual_craft
+4220,Ujenzi wa Mitambo ya Huduma (Construction of Utility Projects),F,masonry_construction|mechanical_vehicle,building_diy|vehicles_mechanics,manual_craft
+4221,Uchimbaji wa Visima (Borehole/Water Well Digging),F,masonry_construction,building_diy,manual_craft
+4290,Ujenzi wa Miundombinu Mingine (Construction of Other Civil Engineering Projects),F,masonry_construction,building_diy,manual_craft
+4312,Uandaaji wa Eneo la Ujenzi (Site Preparation),F,masonry_construction,building_diy,manual_craft
+4321,Usimikaji wa Umeme (Electrical Installation),F,electrical_electronics,building_diy,manual_craft
+4322,"Ufundi Bomba - Maji na Hewa Baridi (Plumbing, Heat & Air-Conditioning Installation)",F,plumbing|handicrafts_artisan,arts_crafts,manual_craft
+4329,Usimikaji Mwingine wa Ujenzi (Other Construction Installation),F,masonry_construction,building_diy,manual_craft
+4330,Umaliziaji wa Majengo (Building Completion & Finishing),F,masonry_construction,building_diy,manual_craft
+4334,Urangiaji wa Nyumba (House Painting & Glazing),F,masonry_construction,building_diy,manual_craft
+4390,Shughuli Maalum za Ujenzi Zingine (Other Specialized Construction Activities),F,masonry_construction,building_diy,manual_craft
+4510,Uuzaji wa Magari (Sale of Motor Vehicles),G,sales_customer_service,fashion_style,trade_commerce
+4520,Matengenezo na Uoshaji wa Magari (Maintenance & Repair of Motor Vehicles),G,sales_customer_service,building_diy,trade_commerce
+4530,Uuzaji wa Vipuri/Spea za Magari (Sale of Motor Vehicle Parts & Accessories),G,sales_customer_service,vehicles_mechanics,trade_commerce
+4540,"Uuzaji na Ukarabati wa Pikipiki (Sale, Maintenance & Repair of Motorcycles & Parts)",G,sales_customer_service,building_diy,trade_commerce
+4610,Udalali wa Bidhaa kwa Kamisheni (Wholesale on a Fee or Contract Basis - Brokerage),G,sales_customer_service,fashion_style,trade_commerce
+4620,Uuzaji wa Mbegu na Pembejeo za Kilimo Jumla (Wholesale of Agricultural Inputs & Live Animals),G,sales_customer_service|farming_agriculture,outdoors_nature|farming_gardening,trade_commerce
+4630,"Uuzaji wa Vyakula na Vinywaji Jumla (Wholesale of Food, Beverages - Mafuta, Unga, Mchele)",G,sales_customer_service|cooking_food_prep,cooking_food,trade_commerce
+4641,"Uuzaji wa Nguo na Vitambaa Jumla (Wholesale of Textiles, Clothing & Footwear)",G,sales_customer_service|tailoring_garment,fashion_style,trade_commerce
+4649,Uuzaji wa Bidhaa za Nyumbani Jumla/Dawa (Wholesale of Household Goods & Pharmaceuticals),G,sales_customer_service|health_caregiving,fashion_style,trade_commerce
+4651,Uuzaji wa Kompyuta Jumla (Wholesale of Computers & Software),G,sales_customer_service|ict_computer,technology_gadgets,trade_commerce
+4652,Uuzaji wa Vifaa vya Umeme/Mawasiliano Jumla (Wholesale of Electronic & Telecom Equipment),G,sales_customer_service|electrical_electronics|ict_computer,fashion_style,trade_commerce
+4653,Uuzaji wa Mashine za Kilimo Jumla (Wholesale of Agricultural Machinery & Equipment),G,sales_customer_service|farming_agriculture,outdoors_nature|farming_gardening,trade_commerce
+4659,Uuzaji wa Mashine na Vifaa vya Maabara Jumla (Wholesale of Other Machinery & Lab Equipment),G,sales_customer_service,fashion_style,trade_commerce
+4661,"Uuzaji wa Gesi, Mkaa na Kuni Jumla (Wholesale of Fuels - Gas, Charcoal, Firewood)",G,sales_customer_service,fashion_style,trade_commerce
+4662,Uuzaji wa Madini na Mabati Jumla (Wholesale of Metals & Metal Ores),G,sales_customer_service|welding_metalwork,fashion_style,trade_commerce
+4663,Uuzaji wa Vifaa vya Ujenzi Jumla (Wholesale of Construction Materials & Hardware),G,sales_customer_service|masonry_construction,building_diy,trade_commerce
+4669,Uuzaji wa Taka na Vyuma Chakavu Jumla (Wholesale of Waste & Scrap),G,sales_customer_service,fashion_style,trade_commerce
+4690,Biashara ya Jumla Isiyobainishwa (Non-Specialized Wholesale Trade),G,sales_customer_service,fashion_style,trade_commerce
+4711,Uuzaji wa Bidhaa Mchanganyiko Rejareja (Retail Sale in Non-Specialized Stores - Mixed Goods),G,sales_customer_service,fashion_style,trade_commerce
+4719,Uuzaji wa Bidhaa Mchanganyiko Maduka Mengine (Other Retail Sale in Non-Specialized Stores),G,sales_customer_service,fashion_style,trade_commerce
+4721,Genge la Mboga na Matunda (Retail Sale of Fruit & Vegetables - Street Stall),G,sales_customer_service,fashion_style,trade_commerce
+4722,"Genge la Samaki Rejareja (Retail Sale of Fish, Crustaceans & Molluscs)",G,fishing_aquaculture|sales_customer_service,fashion_style,trade_commerce
+4723,Uuzaji wa Karafuu na Tumbaku Jumla/Rejareja (Sale of Cloves & Tobacco),G,sales_customer_service,fashion_style,trade_commerce
+4729,"Genge la Vyakula Vingine - Karanga, Tende (Retail Sale of Other Food in Specialized Stores)",G,sales_customer_service|cooking_food_prep,cooking_food,trade_commerce
+4730,Uuzaji wa Mafuta ya Gari/Taa Rejareja (Retail Sale of Automotive Fuel/Kerosene),G,sales_customer_service|mechanical_vehicle,vehicles_mechanics,trade_commerce
+4741,Uuzaji wa Simu Rejareja (Retail Sale of Telecom Equipment - Phones),G,sales_customer_service|ict_computer,fashion_style,trade_commerce
+4742,Uuzaji wa Vifaa vya Elektroniki Rejareja (Retail Sale of Audio/Video/Electronics Equipment),G,sales_customer_service|electrical_electronics,technology_gadgets|photography_media,trade_commerce
+4751,Genge la Vitenge na Vitambaa (Retail Sale of Textiles),G,sales_customer_service,fashion_style,trade_commerce
+4752,"Uuzaji wa Vifaa vya Ujenzi Rejareja (Retail Sale of Hardware, Paints & Glass)",G,sales_customer_service|masonry_construction,building_diy,trade_commerce
+4753,"Uuzaji wa Magodoro na Mapazia Rejareja (Retail Sale of Carpets, Rugs & Curtains)",G,sales_customer_service,fashion_style,trade_commerce
+4754,Uuzaji wa Vifaa vya Umeme wa Nyumbani/Jua Rejareja (Retail Sale of Electrical Household & Solar Equipment),G,sales_customer_service|electrical_electronics,fashion_style,trade_commerce
+4759,"Uuzaji wa Vyombo vya Nyumbani Rejareja (Retail Sale of Other Household Equipment - Plastics, Cookware)",G,sales_customer_service,fashion_style,trade_commerce
+4761,"Uuzaji wa Vitabu na Magazeti Rejareja (Retail Sale of Books, Newspapers & Stationery)",G,sales_customer_service,reading_education,trade_commerce
+4762,Uuzaji wa Vifaa vya Muziki na Filamu Rejareja (Retail Sale of Music & Video Recordings),G,sales_customer_service|creative_media,music_entertainment|photography_media,trade_commerce
+4763,Uuzaji wa Vifaa vya Michezo Rejareja (Retail Sale of Sporting Equipment),G,sales_customer_service,sports_fitness,trade_commerce
+4764,Uuzaji wa Vifaa vya Watoto na Michezo Rejareja (Retail Sale of Games & Toys/Children's Items),G,sales_customer_service,sports_fitness,trade_commerce
+4771,Uuzaji wa Nguo Rejareja - Mpya na Mitumba (Retail Sale of Clothing - New & Second-hand),G,sales_customer_service|tailoring_garment,fashion_style,trade_commerce
+4772,Uuzaji wa Viatu na Dawa za Binadamu Rejareja (Retail Sale of Footwear & Pharmaceuticals),G,sales_customer_service|health_caregiving,fashion_style,trade_commerce
+4773,"Uuzaji wa Magodoro na Vifaa vya Bodaboda Rejareja (Retail Sale in Other Specialized Stores - Mattresses, Safety Gear)",G,sales_customer_service|driving_transport,vehicles_mechanics,trade_commerce
+4774,Uuzaji wa Bidhaa za Mitumba Rejareja (Retail Sale of Second-hand Goods),G,sales_customer_service,fashion_style,trade_commerce
+4781,Uuzaji wa Vyakula na Vinywaji Sokoni (Market Stall Retail Sale of Food & Beverages),G,sales_customer_service|cooking_food_prep,cooking_food,trade_commerce
+4782,Uuzaji wa Nguo na Viatu Sokoni (Market Stall Retail Sale of Textiles & Footwear),G,sales_customer_service|tailoring_garment,fashion_style,trade_commerce
+4789,Uuzaji wa Bidhaa Nyingine Sokoni (Market Stall Retail Sale of Other Goods),G,sales_customer_service,fashion_style,trade_commerce
+4791,Uuzaji wa Sigara/Tumbaku kwa Kipande (Retail Sale via Mail Order/Loose Cigarette Vending),G,sales_customer_service,fashion_style,trade_commerce
+4799,"Uuzaji wa Reja Reja Mwingine Asiye Dukani (Other Retail Sale Not in Stores, Stalls or Markets)",G,sales_customer_service,fashion_style,trade_commerce
+4911,"Usafirishaji wa Abiria kwa Reli (Passenger Rail Transport, Interurban)",H,driving_transport,vehicles_mechanics,trade_commerce
+4912,Usafirishaji wa Mizigo kwa Reli (Freight Rail Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+4921,Usafirishaji wa Abiria Mjini (Urban & Suburban Passenger Land Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+4922,"Daladala, Bajaji na Bodaboda (Passenger Land Transport - Daladala/Bajaji/Bodaboda Operators)",H,driving_transport,vehicles_mechanics,trade_commerce
+4923,Usafirishaji wa Mizigo Barabarani (Freight Transport by Road),H,driving_transport,vehicles_mechanics,trade_commerce
+5011,Uwakala wa Meli (Sea & Coastal Freight Water Transport Agency),H,driving_transport,vehicles_mechanics,trade_commerce
+5012,Usafirishaji wa Mizigo kwa Meli (Sea & Coastal Freight Water Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+5022,Usafirishaji wa Mizigo kwa Maji ya Bara (Inland Freight Water Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+5110,Usafirishaji wa Abiria kwa Ndege (Passenger Air Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+5120,Usafirishaji wa Mizigo kwa Ndege (Freight Air Transport),H,driving_transport,vehicles_mechanics,trade_commerce
+5210,Uhifadhi wa Mizigo - Ghala (Warehousing & Storage),H,driving_transport,vehicles_mechanics,trade_commerce
+5221,Ulinzi wa Magari na Stendi (Parking Attendant & Bus-Stand Coordination Services),H,driving_transport,vehicles_mechanics,trade_commerce
+5222,Huduma za Mizigo Bandarini - Anga (Service Activities Incidental to Air Transportation),H,driving_transport,vehicles_mechanics,trade_commerce
+5223,Huduma za Tiketi za Ndege (Service Activities Incidental to Air Transportation - Ticketing),H,driving_transport,vehicles_mechanics,trade_commerce
+5224,Vibarua wa Kupakua Mizigo (Cargo Handling/Loading Services),H,driving_transport,vehicles_mechanics,trade_commerce
+5229,Wakala wa Forodha (Customs Clearing & Forwarding Agency),H,driving_transport,vehicles_mechanics,trade_commerce
+5310,Huduma za Posta (Postal Activities),H,driving_transport,vehicles_mechanics,trade_commerce
+5320,Usafirishaji wa Vifurushi/Boda Courier (Courier Activities),H,driving_transport,vehicles_mechanics,trade_commerce
+5510,Hoteli na Huduma za Malazi (Hotels & Accommodation Services),I,hospitality_tourism,travel_hospitality,service_hospitality
+5520,Maeneo ya Kambi na Karavani (Camping Grounds & Recreational Vehicle Parks),I,cooking_food_prep,vehicles_mechanics,service_hospitality
+5590,Malazi Mengine (Other Accommodation),I,hospitality_tourism,travel_hospitality,service_hospitality
+5610,Mgahawa/Mama Lishe (Restaurants & Mobile Food Service Activities),I,cooking_food_prep,cooking_food,service_hospitality
+5621,Huduma za Chakula kwa Matukio (Event Catering Activities),I,cooking_food_prep,cooking_food,service_hospitality
+5629,Huduma Nyingine za Chakula (Other Food Service Activities),I,cooking_food_prep,cooking_food,service_hospitality
+5630,Uuzaji wa Vinywaji - Baa (Beverage Serving Activities),I,sales_customer_service,cooking_food,service_hospitality
+5811,Uchapishaji wa Vitabu (Book Publishing),J,ict_computer,reading_education,technical_specialized
+5813,Uchapishaji wa Magazeti (Publishing of Newspapers & Periodicals),J,ict_computer,technology_gadgets,technical_specialized
+5819,Uchapishaji Mwingine (Other Publishing Activities),J,ict_computer,technology_gadgets,technical_specialized
+5820,Uchapishaji wa Programu za Kompyuta (Software Publishing),J,ict_computer,technology_gadgets,technical_specialized
+5821,Utengenezaji wa Michezo ya Kompyuta (Publishing of Computer Games),J,ict_computer,technology_gadgets|sports_fitness,technical_specialized
+5911,"Uzalishaji wa Filamu na Video (Motion Picture, Video & TV Programme Production)",J,ict_computer,photography_media,technical_specialized
+5912,"Uhariri wa Video (Motion Picture, Video & TV Programme Post-Production/Editing)",J,ict_computer,photography_media,technical_specialized
+5913,"Usambazaji wa Filamu (Motion Picture, Video & TV Programme Distribution)",J,ict_computer,photography_media,technical_specialized
+5920,Studio ya Kurekodi Sauti/Muziki (Sound Recording & Music Publishing),J,creative_media,music_entertainment,technical_specialized
+6010,Utangazaji wa Redio (Radio Broadcasting),J,ict_computer,technology_gadgets,technical_specialized
+6020,Utangazaji wa Televisheni (Television Programming & Broadcasting),J,ict_computer,technology_gadgets,technical_specialized
+6110,Mawasiliano ya Simu za Waya/Mtandao (Wired Telecommunications Activities),J,ict_computer,technology_gadgets,technical_specialized
+6120,Mawasiliano ya Simu Bila Waya (Wireless Telecommunications Activities),J,ict_computer,technology_gadgets,technical_specialized
+6130,Mawasiliano ya Setilaiti (Satellite Telecommunications Activities),J,ict_computer,technology_gadgets,technical_specialized
+6190,Mawasiliano Mengine (Other Telecommunications Activities),J,ict_computer,technology_gadgets,technical_specialized
+6201,Utengenezaji wa Programu za Kompyuta (Computer Programming/Software Development),J,ict_computer,technology_gadgets,technical_specialized
+6202,Ushauri wa Kompyuta na Usalama wa Mtandao (Computer Consultancy & Cybersecurity),J,ict_computer,technology_gadgets,technical_specialized
+6209,Huduma Nyingine za Tehama (Other IT & Computer Service Activities),J,ict_computer,technology_gadgets,technical_specialized
+6311,"Uchakataji wa Takwimu na Hifadhi ya Wingu (Data Processing, Hosting & Related Activities)",J,ict_computer,technology_gadgets,technical_specialized
+6312,Tovuti za Maudhui (Web Portals),J,ict_computer,technology_gadgets,technical_specialized
+6391,Huduma za Habari (News Agency Activities),J,ict_computer,technology_gadgets,technical_specialized
+6399,Huduma Nyingine za Habari (Other Information Service Activities n.e.c.),J,ict_computer,technology_gadgets,technical_specialized
+6411,Huduma za Benki Kuu (Central Banking),K,accounting_bookkeeping,reading_education,professional_office
+6419,Huduma za Kibenki (Other Monetary Intermediation - Banking Services),K,accounting_bookkeeping,reading_education,professional_office
+6420,Shughuli za Makampuni Tanzu (Activities of Holding Companies),K,accounting_bookkeeping,reading_education,professional_office
+6430,"Mifuko ya Uwekezaji (Trusts, Funds & Similar Financial Entities)",K,accounting_bookkeeping,reading_education,professional_office
+6491,Ukodishaji wa Kifedha (Financial Leasing),K,accounting_bookkeeping,reading_education,professional_office
+6492,"SACCOS na Taasisi za Mikopo (Microfinance, SACCOS & Other Credit Granting)",K,accounting_bookkeeping,reading_education,professional_office
+6499,Huduma Nyingine za Kifedha/Uwekezaji (Other Financial Service Activities n.e.c.),K,accounting_bookkeeping,reading_education,professional_office
+6511,Bima ya Maisha (Life Insurance),K,accounting_bookkeeping,reading_education,professional_office
+6512,Bima Isiyo ya Maisha (Non-Life Insurance),K,accounting_bookkeeping,reading_education,professional_office
+6530,Mifuko ya Pensheni (Pension Funding),K,accounting_bookkeeping,reading_education,professional_office
+6611,Usimamizi wa Masoko ya Fedha (Administration of Financial Markets),K,marketing_management|accounting_bookkeeping,reading_education,professional_office
+6612,Wakala wa Forex - Bureau de Change (Security & Commodity Contracts Brokerage),K,accounting_bookkeeping,reading_education,professional_office
+6619,Huduma Nyingine za Kifedha za Msaada (Other Activities Auxiliary to Financial Services),K,accounting_bookkeeping,reading_education,professional_office
+6621,Tathmini ya Hatari na Uharibifu (Risk & Damage Evaluation),K,accounting_bookkeeping,reading_education,professional_office
+6622,Wakala wa Bima (Activities of Insurance Agents & Brokers),K,accounting_bookkeeping,reading_education,professional_office
+6629,Huduma Nyingine za Bima (Other Activities Auxiliary to Insurance & Pension Funding),K,accounting_bookkeeping,reading_education,professional_office
+6630,Usimamizi wa Mifuko ya Uwekezaji (Fund Management Activities),K,marketing_management,reading_education,professional_office
+6810,Usimamizi wa Mali Isiyohamishika (Real Estate Activities with Own/Leased Property),L,marketing_management,reading_education,professional_office
+6820,Udalali wa Mali Isiyohamishika kwa Ada (Real Estate Activities on a Fee/Contract Basis),L,marketing_management,reading_education,professional_office
+6910,Huduma za Sheria/Uwakili (Legal Activities - Law Firm),M,marketing_management,reading_education,professional_office
+6920,"Uhasibu na Ushauri wa Kodi (Accounting, Bookkeeping, Auditing & Tax Consultancy)",M,accounting_bookkeeping,reading_education,professional_office
+7020,Ushauri wa Usimamizi (Management Consultancy Activities),M,marketing_management,reading_education,professional_office
+7110,Usanifu wa Majengo na Uhandisi (Architectural & Engineering Activities),M,marketing_management,reading_education,professional_office
+7120,Uchunguzi na Uchambuzi wa Kiufundi (Technical Testing & Analysis),M,marketing_management,reading_education,professional_office
+7210,Utafiti wa Sayansi na Uhandisi (Research & Development on Natural Sciences & Engineering),M,marketing_management,reading_education,professional_office
+7220,Utafiti wa Sayansi za Jamii (Research & Development on Social Sciences & Humanities),M,marketing_management,helping_community,professional_office
+7310,Utangazaji wa Biashara (Advertising),M,marketing_management,reading_education,professional_office
+7320,Utafiti wa Soko na Maoni ya Umma (Market Research & Public Opinion Polling),M,marketing_management,reading_education,professional_office
+7410,"Usanifu Maalum - Mitindo, Bidhaa (Specialized Design Activities - Fashion, Product)",M,marketing_management,fashion_style,professional_office
+7420,Upigaji Picha na Video (Photographic Activities),M,marketing_management,photography_media,professional_office
+7430,Tafsiri ya Lugha (Translation & Interpretation Activities),M,marketing_management,reading_education,professional_office
+7490,"Huduma Nyingine za Kitaalamu (Other Professional, Scientific & Technical Activities n.e.c.)",M,marketing_management,reading_education,professional_office
+7500,Huduma za Mifugo (Veterinary Activities),M,livestock_animal,animals_pets,professional_office
+7710,Ukodishaji wa Magari (Renting & Leasing of Motor Vehicles),N,marketing_management,helping_community,professional_office
+7721,Ukodishaji wa Vifaa vya Burudani (Renting of Recreational & Sports Goods),N,creative_media,music_entertainment,professional_office
+7729,"Ukodishaji wa Vifaa vya Matukio (Renting of Other Personal & Household Goods - Tents, Sound)",N,marketing_management,helping_community,professional_office
+7730,Ukodishaji wa Mitambo na Vifaa vya Ujenzi (Renting of Other Machinery & Equipment),N,mechanical_vehicle|masonry_construction,vehicles_mechanics|building_diy,professional_office
+7740,Ukodishaji wa Ukumbi (Leasing of Intellectual Property/Venue Hire),N,marketing_management,helping_community,professional_office
+7810,Wakala wa Ajira (Activities of Employment Placement Agencies),N,marketing_management,helping_community,professional_office
+7820,Wakala wa Ajira za Muda (Temporary Employment Agency Activities),N,marketing_management,helping_community,professional_office
+7830,Huduma Nyingine za Rasilimali Watu (Other Human Resources Provision),N,marketing_management,helping_community,professional_office
+7911,Wakala wa Safari (Travel Agency Activities),N,marketing_management,travel_hospitality,professional_office
+7912,Uongozaji wa Watalii (Tour Operator Activities),N,marketing_management,helping_community,professional_office
+7990,Huduma Nyingine za Hifadhi za Safari (Other Reservation Service & Related Activities),N,marketing_management,helping_community,professional_office
+8010,Ulinzi wa Kibinafsi (Private Security Activities),N,marketing_management,helping_community,professional_office
+8020,Mifumo ya Ulinzi - CCTV (Security Systems Service Activities),N,marketing_management,helping_community,professional_office
+8030,Uchunguzi wa Kibinafsi (Investigation Activities),N,marketing_management,helping_community,professional_office
+8110,Huduma Mchanganyiko za Majengo (Combined Facilities Support Activities),N,marketing_management,helping_community,professional_office
+8121,Usafishaji wa Majengo (General Cleaning of Buildings),N,marketing_management,helping_community,professional_office
+8129,Usafishaji Mwingine wa Majengo na Viwanda (Other Building & Industrial Cleaning Activities),N,masonry_construction,building_diy,professional_office
+8130,Utunzaji wa Bustani na Mandhari (Landscape Care & Maintenance),N,health_caregiving,helping_community|farming_gardening,professional_office
+8211,Usimamizi wa Ofisi (Combined Office Administrative Service Activities),N,marketing_management,helping_community,professional_office
+8219,"Unakili na Uchapishaji wa Nyaraka (Photocopying, Document Preparation & Office Support)",N,marketing_management,helping_community,professional_office
+8220,Huduma kwa Wateja - Call Center (Customer Contact Centre Activities),N,marketing_management,helping_community,professional_office
+8230,Uratibu wa Matukio na Mikutano (Organization of Conventions & Trade Shows),N,sales_customer_service,helping_community,professional_office
+8291,Ukusanyaji wa Madeni (Activities of Collection Agencies & Credit Bureaus),N,marketing_management,helping_community,professional_office
+8292,Ufungashaji wa Bidhaa (Packaging Activities),N,marketing_management,helping_community,professional_office
+8299,Huduma Nyingine za Kusaidia Biashara (Other Business Support Service Activities n.e.c.),N,marketing_management,helping_community,professional_office
+8510,Elimu ya Awali na Msingi (Pre-Primary & Primary Education),P,teaching_training,reading_education,professional_office
+8521,Elimu ya Sekondari ya Jumla (General Secondary Education),P,teaching_training,reading_education,professional_office
+8522,Elimu ya Sekondari ya Ufundi/Udereva (Technical & Vocational Secondary Education),P,teaching_training|handicrafts_artisan|driving_transport,reading_education|arts_crafts,professional_office
+8530,Elimu ya Juu (Higher/Tertiary Education),P,teaching_training,reading_education,professional_office
+8532,"Vyuo vya Ufundi Stadi - Uashi, Ushonaji (Technical & Vocational Training - Masonry, TailFursag)",P,teaching_training|tailoring_garment|handicrafts_artisan,fashion_style|arts_crafts,professional_office
+8541,Elimu ya Michezo na Burudani (Sports & Recreation Education),P,teaching_training|creative_media,reading_education|sports_fitness|music_entertainment,professional_office
+8549,Elimu Nyingine n.e.c. (Other Education n.e.c.),P,teaching_training,reading_education,professional_office
+8550,Mafunzo ya Lugha na Mengine (Educational Support Activities - Language Training),P,teaching_training,reading_education,professional_office
+8553,Shule za Udereva (Driving Schools),P,teaching_training|driving_transport,reading_education,professional_office
+8559,Mafunzo ya Programu na Mengine (Other Education n.e.c. - Coding Bootcamps),P,teaching_training,reading_education,professional_office
+8610,Hospitali (Hospital Activities),Q,health_caregiving,helping_community,service_hospitality
+8620,Kliniki na Huduma za Madaktari (Medical & Dental Practice Activities),Q,health_caregiving,helping_community,service_hospitality
+8690,"Huduma Nyingine za Afya - Maabara, Waganga wa Asili (Other Human Health Activities - Labs, Traditional Healers)",Q,health_caregiving,helping_community|outdoors_nature,service_hospitality
+8710,Vituo vya Wauguzi (Residential Nursing Care Facilities),Q,health_caregiving,helping_community,service_hospitality
+8720,Huduma za Watu wa Ulemavu wa Akili (Residential Care for Mental Health & Substance Abuse),Q,health_caregiving,helping_community,service_hospitality
+8730,Huduma kwa Wazee na Walemavu (Residential Care for Elderly & Disabled),Q,health_caregiving,helping_community,service_hospitality
+8790,Huduma Nyingine za Makazi (Other Residential Care Activities),Q,health_caregiving,helping_community,service_hospitality
+8810,Huduma za Jamii kwa Wazee Bila Malazi (Social Work Without Accommodation for Elderly & Disabled),Q,hospitality_tourism,helping_community|travel_hospitality,service_hospitality
+8890,Huduma Nyingine za Jamii (Other Social Work Activities Without Accommodation),Q,hospitality_tourism,helping_community,service_hospitality
+9000,"Sanaa na Burudani (Creative, Arts & Entertainment Activities)",R,creative_media|handicrafts_artisan,music_entertainment|arts_crafts,service_hospitality
+9101,Huduma za Maktaba na Kumbukumbu (Library & Archive Activities),R,creative_media,music_entertainment,service_hospitality
+9103,"Bustani za Wanyama na Mimea (Botanical & Zoological Gardens, Nature Reserves)",R,creative_media,outdoors_nature|farming_gardening|animals_pets,service_hospitality
+9200,Michezo ya Kubahatisha/Kubashiri (Gambling & Betting Activities),R,creative_media,sports_fitness,service_hospitality
+9311,Uendeshaji wa Vituo vya Michezo (Operation of Sports Facilities),R,creative_media,sports_fitness,service_hospitality
+9312,Klabu za Michezo (Activities of Sports Clubs),R,creative_media,sports_fitness,service_hospitality
+9319,Shughuli Nyingine za Michezo (Other Sports Activities),R,creative_media,sports_fitness,service_hospitality
+9321,Mbuga za Michezo na Burudani (Amusement Parks & Theme Parks),R,creative_media,sports_fitness|music_entertainment,service_hospitality
+9329,Burudani Nyingine (Other Amusement & Recreation Activities n.e.c.),R,creative_media,music_entertainment,service_hospitality
+9411,Mafunzo ya Ujasiriamali (Business & Employers Membership Organization Activities),S,teaching_training,arts_crafts,service_hospitality
+9412,Vyama vya Kitaaluma (Activities of Professional Membership Organizations),S,handicrafts_artisan,arts_crafts,service_hospitality
+9420,Vyama vya Wafanyakazi (Activities of Trade Unions),S,sales_customer_service,arts_crafts,service_hospitality
+9491,Huduma za Kidini (Activities of Religious Organizations),S,handicrafts_artisan,arts_crafts,service_hospitality
+9492,Shughuli za Kisiasa (Activities of Political Organizations),S,handicrafts_artisan,arts_crafts,service_hospitality
+9499,Vyama Vingine vya Kijamii (Activities of Other Membership Organizations n.e.c.),S,handicrafts_artisan,arts_crafts,service_hospitality
+9511,Ukarabati wa Kompyuta (Repair of Computers & Peripheral Equipment),S,ict_computer,technology_gadgets|building_diy,service_hospitality
+9512,Ukarabati wa Simu na Vifaa vya Mawasiliano (Repair of Communication Equipment),S,handicrafts_artisan,building_diy,service_hospitality
+9521,Ukarabati wa Vifaa vya Umeme vya Nyumbani (Repair of Consumer Electronics),S,electrical_electronics,building_diy,service_hospitality
+9522,Ukarabati wa Friji na Vifaa vya Nyumbani (Repair of Household Appliances & Garden Equipment),S,handicrafts_artisan,building_diy,service_hospitality
+9524,Ukarabati wa Samani (Repair of Furniture & Home Furnishings),S,carpentry_woodwork,building_diy,service_hospitality
+9525,Ukarabati wa Saa (Repair of Watches & Clocks/Jewellery),S,handicrafts_artisan,building_diy,service_hospitality
+9529,"Ukarabati wa Bidhaa za Kibinafsi - Baiskeli, Viatu (Repair of Other Personal & Household Goods)",S,handicrafts_artisan,building_diy,service_hospitality
+9601,Udobi - Kufua na Kupiga Pasi Nguo (Washing & Dry-Cleaning of Textile & Fur Products),S,tailoring_garment,fashion_style,service_hospitality
+9602,Saluni na Barbershop (Hairdressing & Other Beauty Treatment),S,hairdressing_beauty,beauty_grooming,service_hospitality
+9603,Uuzaji wa Majeneza na Huduma za Maziko (Funeral & Related Activities),S,sales_customer_service,arts_crafts,service_hospitality
+9609,Huduma Nyingine za Kibinafsi (Other Personal Service Activities n.e.c.),S,handicrafts_artisan,arts_crafts,service_hospitality

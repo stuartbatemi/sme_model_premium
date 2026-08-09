@@ -1,8 +1,6 @@
 """
 run_me.py
 =========
-JUST RUN THIS FILE. It will ASK YOU QUESTIONS in the terminal -
-you don't need to open or edit any code.
 
       python3 run_me.py
 
