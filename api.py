@@ -21,6 +21,7 @@ Or with curl:
 
 import sys
 import os
+import re
 
 # ── Make sure Python can find predict.py and features.py ──────────────────────
 # api.py lives in the same folder as predict.py; adjust this path if needed.
