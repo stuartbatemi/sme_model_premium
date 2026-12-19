@@ -1,0 +1,13 @@
+# Not needed at runtime — keeps the image small and builds fast.
+# (predict.py only reads ./models/*, never the training CSV.)
+sme_modelpremium_*_dataset.csv
+train_model.py
+run_me.py
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+.git/
+.env
+node_modules/
+package-lock.json

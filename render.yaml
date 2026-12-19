@@ -1,0 +1,9 @@
+# render.yaml — put at the ROOT of the sme_model_premium repo.
+services:
+  - type: web
+    name: sme-model-premium
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
